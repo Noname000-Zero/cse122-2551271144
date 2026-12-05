@@ -31,6 +31,7 @@ Mở index.html ở thư mục gốc bằng trình duyệt để chọn bài; ho
 | ex29 | [Bảng kết quả học tập và phân trang](ex29/index.html) | Đã kiểm tra đúng 5 sinh viên, phân trang 2/2/1 theo Hà duyệt |
 | ex12 | [In lịch tờ theo Ngày – Tháng – Năm](ex12/index.html) | Đã kiểm tra ngày/năm nhuận và lời chào; nền GIF tự tạo theo Hà duyệt |
 | ex15 | [Máy tính bỏ túi](ex15/index.html) | Đã kiểm tra phép tính, ngoặc, thập phân, chia cho 0 và bàn phím |
+| ex23 | [Thư viện ảnh — Hiệu ứng Hover](ex23/index.html) | Đã kiểm tra6 ảnh,hover/focus zoom1.12 và desktop/mobile;giới hạn PDF ghi trong báo cáo |
 | BTTH01 | [Hướng dẫn](BTTH01/README.md) | Giữ nguyên |
 
 ex04–ex06 dùng ảnh mới Hà cung cấp, khác ảnh gốc trong PDF; không xác nhận khớp từng điểm ảnh của mẫu. [Báo cáo đối chiếu chi tiết](VERIFICATION.md). Các thư mục bai01–bai03 giữ nguyên. Trạng thái push kiểm tra bằng lịch sử commit trên GitHub, không đồng nghĩa nộp LMS hoặc được chấm đạt.
@@ -60,3 +61,9 @@ ex18/ex19 hiện không còn thiếu tài nguyên bắt buộc. Đã chuẩn hó
 ex29 dùng đúng5 sinh viên và chia3 trang2/2/1, không thêm hồ sơ. ex28 chỉ dùng phần Chi phí đầy đủ đọc được theo Hà duyệt. ex12 dùng GIF nền tự tạo, nút In lịch cập nhật tờ lịch trên trang; không mở hộp thoại máy in. ex15 dùng nút ngoặc kết hợp để giữ lưới4×5; dấu % là phép chia lấy dư, đây là lựa chọn triển khai vì đề không định nghĩa nghĩa của ký hiệu. Các lựa chọn/giới hạn và nguồn ảnh được ghi trong VERIFICATION.md.
 
 Mở index.html gốc hoặc exNN/index.html bằng Chrome; thư viện và ảnh dùng local, không cần npm/máy chủ. ex20 và các sản phẩm cũ giữ nguyên; không nộp LMS.
+
+## Hoàn thiện ex23 và kiểm kê30 bài
+
+ex23 đã có đủ6 ảnh local,CSS Grid3 cột,hover/focus zoom1.12 và lớp phủ gradient;đã kiểm thử Chrome ở5 viewport và thuộc đợt commit/push này. Mở index.html gốc để chọn bài.
+
+Kiểm kê ex01–ex30:30/30 có index.html và css/style.css;ex04–ex30 đủ các mục bắt buộc theo cây LMS cuối PDF;ex01–ex03 đủ cấu trúc chung nhưng không có PDF trong thư mục nguồn tương ứng để đối chiếu thêm. Không phát hiện tệp bắt buộc thiếu theo nguồn hiện có hoặc liên kết local literal gãy. **Lượt này chỉ kiểm thử chức năng ex23**,không chạy lại29 bài cũ. Giới hạn từng bài và bảng kiểm kê30 dòng ở [VERIFICATION.md](VERIFICATION.md). Không tự nộp LMS.

@@ -614,3 +614,78 @@ Khác mẫu: phần mô tả chỉ cho5 sinh viên,ảnh mẫu có tên/mã/lớ
 - Kiểm tra syntax JS,tất cả đường dẫn tương đối/mục lục,hash6 PDF,hash ảnh sao chép và Bootstrap trước commit. Thư viện5.3.3 thật giữ nguyên byte kèm MIT;CSS tùy chỉnh trong css/style.css,JS tương tác ngoài. Các tệp bổ sung js/thư viện/nguồn ảnh phục vụ chạy độc lập,không thay đường dẫn LMS bắt buộc.
 - Cập nhật README,index và kiểm kê nguồn; chỉ commit/push **ex24/ex27/ex28/ex29/ex12/ex15** cùng tài liệu quản lý. Đề PDF,CV và BoSung nguồn vẫn ngoài Git. Không sửa ex20 hoặc bài khác;không có thay đổi phụ thuộc dùng chung cần làm lại ex20.
 - Giới hạn: Chrome tại các viewport trên,chưa kiểm thử đa trình duyệt/được LMS chấm. Phần Chi phí ex28 và phân trang ex29 theo quyết định Hà duyệt;nền ex12 và ảnh tận dụng không khẳng định trùng mẫu. Không tự nộp LMS hoặc tạo dịch vụ/đăng ký/thanh toán thật.
+
+
+## Ex23 — Thư viện ảnh với Hover Zoom
+
+**ex23 hoàn thiện và qua kiểm tra trong phạm vi PDF/ảnh mẫu hiện có.** Đã xác minh repo main sạch trước khi làm,đọc lại quy tắc cá nhân2.4 và quy định chung. Không có thư mục sản phẩm ex23 trước lượt này. Đã đọc và mở cả2 trang PDF: sách171 và quy chuẩn cuối. PDF/ảnh nguồn cũ giữ nguyên hash.
+
+### Đối chiếu yêu cầu với sản phẩm
+
+| Yêu cầu/nguồn | Kết quả thực tế |
+| --- | --- |
+| Tiêu đề Thư viện ảnh — Hiệu ứng Hover và hướng dẫn dưới theo mẫu | Đúng nội dung; h1 và đoạn hướng dẫn căn giữa |
+| Sáu ảnh trên Grid3 cột | Đủ Hạ Long,Sơn Đoòng,Bản Giốc,Fansipan,Đồng bằng sông Cửu Long,Phong Nha theo thứ tự mẫu; desktop3×2 |
+| Ô ảnh radius12px,shadow mềm,overflow:hidden | Đúng computed style; phần ảnh phóng ra ngoài được cắt trong ô |
+| img cao180px,object-fit:cover | Đúng cả6 ảnh tại1366/768/600/390/320px; ảnh thật decode thành công |
+| Hover transform:scale(1.12),chuyển mượt | Thử hover cả6 ô,đo ma trận scale1.12; transition.4s; chú thích không dịch chuyển |
+| Lớp phủ position:absolute + linear-gradient ở đáy | figcaption.overlay nằm đáy trong figure position:relative; gradient trong suốt→đen, chữ trắng đọc được |
+| Bàn phím | Sáu figure có tabindex,Tab đi lần lượt; focus-visible có viền và cùng hiệu ứng zoom1.12,không giả nút không có hành động |
+| Responsive và reduced-motion | 3 cột tại1366/768,2 cột600,1 cột390/320; không tràn ngang. Reduced-motion bỏ transition nhưng giữ chú thích/focus |
+| LMS | ex23/index.html + css/style.css đúng trang cuối; bổ sung images riêng vì nội dung cần6 ảnh. Không inline CSS,không cần JavaScript/thư viện |
+
+### Nguồn ảnh và giới hạn đề
+
+Sáu ảnh được sao chép nguyên byte từ ex11/images sang ex23/images,không phụ thuộc đường dẫn bài khác khi chạy và không sửa nguồn. Ảnh1–5 do Hà cung cấp trước đây; ảnh6 Phong Nha của Tonguc Ozluk/Commons/CC BY-SA4.0 có ghi công tại giao diện và ex23/assets.md. Không khẳng định trùng tuyệt đối ảnh mẫu; ảnh mẫu gắn ảnh bãi biển với tên Hạ Long nên dùng ảnh Hạ Long phù hợp đã có. Không thiếu tài nguyên bắt buộc,không cần yêu cầu Hà bổ sung ảnh.
+
+Trang171 dừng giữa câu “lớp phủ … nền chuyển sắc từ trong suốt sang”,sau đó là trang quy chuẩn; không có phần tiếp theo. Lớp phủ tối/chữ trắng đọc được trong mẫu và trọng tâm đã yêu cầu absolute+linear-gradient. Opacity.82,transition.4s,gap16px,khung1000px và breakpoint760/480 là lựa chọn triển khai,không nhận là thông số bị thiếu do giảng viên cung cấp. Không tự dựng tính năng lightbox hoặc hành động click ảnh không được yêu cầu.
+
+### Bằng chứng kiểm thử ex23
+
+Chrome/Playwright tại1366×900,768×900,600×900,390×900,320×900:5 ca bố cục; đủ ảnh/chú thích đúng thứ tự,ảnh180px,bo góc12,overflow hidden và gradient. Đã xem ảnh chụp desktop/mobile,thử6 hover và6 đích Tab với zoom thật,đo lớp phủ giữ nguyên vị trí khi ảnh biến đổi; thử reduced-motion. Không lỗi JavaScript/request; chỉ tải tài nguyên local,liên kết ngoài chỉ là nguồn/giấy phép ghi công. PDF và6 ảnh sao chép có hash trước/sau khớp. Công cụ/kết quả tại C:/Windows/Temp/cse122-tools/ex23-tests.json,không commit file tạm. Chưa kiểm thử đa trình duyệt hoặc được LMS chấm.
+
+## Kiểm kê cấu trúc ex01–ex30
+
+**Phân biệt phạm vi:** đây là kiểm kê tệp và đường dẫn tĩnh,không phải chạy lại chức năng30 bài. Lượt này chỉ kiểm thử trình duyệt/chức năng **ex23**. Các trạng thái chức năng bài khác trong hồ sơ là kết quả đợt trước,không được coi là kết quả kiểm thử lại ở lượt này.
+
+- Cả30 bài có index.html và css/style.css,link CSS ngoài đúng.
+- ex04–ex30: đọc cây cấu trúc trang cuối của27 PDF local để xác định tệp/thư mục bắt buộc;27/27 đủ theo cây đó.
+- ex01–ex03: không có PDF trong thư mục DuLieuNguon/exNN tương ứng; chỉ xác minh đủ cấu trúc chung đã có,không tự nhận đã đối chiếu quy chuẩn riêng chưa được cung cấp. Không yêu cầu Hà cung cấp lại để sửa bài đã nộp; chỉ ghi giới hạn căn cứ.
+- Không có mục bắt buộc bị thiếu theo nguồn hiện có; không phát hiện tài nguyên/liên kết literal local gãy trong HTML/CSS tùy chỉnh hoặc CSS inline. Kiểm tra này không giải mã mọi ảnh,không chạy JS,không bao phủ URL dựng động/API/liên kết ngoài hoặc tương tác.
+
+Ký hiệu: H=index.html,C=css/style.css,J=js/script.js,I=images/. Cột cấu trúc là các mục bắt buộc theo nguồn kiểm kê;các tệp bổ sung hợp lệ vẫn giữ nguyên. Riêng images của ex12/ex14/ex23 không được liệt kê ở cây LMS cuối nhưng có trong sản phẩm để đáp ứng nội dung cần ảnh.
+
+| Bài | Cấu trúc bắt buộc | Căn cứ/kết quả | Kiểm thử chức năng lượt này | Giới hạn còn lại theo hồ sơ |
+| --- | --- | --- | --- | --- |
+| ex01 | H+C | Đủ theo quy định chung;không có PDF local | Không chạy lại | Không có PDF trong DuLieuNguon/ex01; đủ theo quy định chung; Hà từng xác nhận nộp lại. |
+| ex02 | H+C | Đủ theo quy định chung;không có PDF local | Không chạy lại | Không có PDF trong DuLieuNguon/ex02; đủ theo quy định chung; Hà từng xác nhận nộp lại. |
+| ex03 | H+C | Đủ theo quy định chung;không có PDF local | Không chạy lại | Không có PDF trong DuLieuNguon/ex03; đủ theo quy định chung; Hà từng xác nhận nộp lại. |
+| ex04 | H+C+I | Đủ theo PDF cuối | Không chạy lại | Ảnh Hà cung cấp; không khẳng định trùng ảnh gốc mẫu. |
+| ex05 | H+C+I | Đủ theo PDF cuối | Không chạy lại | Ảnh hoa Hà cung cấp; không khẳng định trùng ảnh gốc mẫu. |
+| ex06 | H+C+I | Đủ theo PDF cuối | Không chạy lại | Ảnh món ăn Hà cung cấp; không khẳng định trùng ảnh gốc mẫu. |
+| ex07 | H+C+I | Đủ theo PDF cuối | Không chạy lại | Ảnh Double Rich do Hà cung cấp, đúng thương hiệu; không nhận trùng mẫu tuyệt đối. |
+| ex08 | H+C+I | Đủ theo PDF cuối | Không chạy lại | Bảy ảnh thay thế có nguồn/giấy phép; Du lịch chỉ thông báo ngắn theo Hà chốt. |
+| ex09 | H+C | Đủ theo PDF cuối | Không chạy lại | CV đã được Hà duyệt công khai; CV gốc ngoài Git; Orbit Academy chỉ chạy local theo README. |
+| ex10 | H+C | Đủ theo PDF cuối | Không chạy lại | Gửi biểu mẫu là demo, không gửi email thật. |
+| ex11 | H+C+I | Đủ theo PDF cuối | Không chạy lại | Đủ sáu ảnh theo hồ sơ trước; ảnh Phong Nha Commons có ghi công, không nhận trùng mẫu tuyệt đối. |
+| ex12 | H+C+J | Đủ theo PDF cuối | Không chạy lại | GIF nền tự tạo được Hà duyệt; In lịch kết xuất trên trang, không mở hộp thoại máy in. |
+| ex13 | H+C+J+I | Đủ theo PDF cuối | Không chạy lại | 11 GIF LED tự tạo được Hà duyệt; PDF cắt phần mô tả, ngưỡng lời chào là lựa chọn triển khai đã ghi. |
+| ex14 | H+C+J | Đủ theo PDF cuối | Không chạy lại | Ảnh tận dụng từ bộ sưu tập; mô tả/độ cao theo đề, không coi là cập nhật địa lý độc lập. |
+| ex15 | H+C+J | Đủ theo PDF cuối | Không chạy lại | Dấu % là chia lấy dư; ngoặc kết hợp, làm tròn12 chữ số có nghĩa; các lựa chọn đã ghi rõ. |
+| ex16 | H+C+J | Đủ theo PDF cuối | Không chạy lại | Dữ liệu chỉ trong phiên, không lưu sau tải lại vì đề không yêu cầu. |
+| ex17 | H+C+J | Đủ theo PDF cuối | Không chạy lại | Kiểm tra dữ liệu phía trình duyệt; không tạo tài khoản thật. |
+| ex18 | H+C+I | Đủ theo PDF cuối | Không chạy lại | Ảnh Hà cung cấp có watermark được giữ nguyên; không nhận trùng ảnh gốc mẫu. |
+| ex19 | H+C+I | Đủ theo PDF cuối | Không chạy lại | PDF mô tả bị cắt, hai đoạn lấy từ ảnh mẫu đọc được; ảnh đồi cát Hà cung cấp. |
+| ex20 | H+C+I | Đủ theo PDF cuối | Không chạy lại | Ảnh hoa hồng local dạng JPG; mức hiệu ứng là lựa chọn triển khai; đã có bằng chứng SVG ở đợt trước. |
+| ex21 | H+C+I | Đủ theo PDF cuối | Không chạy lại | Bốn SVG tự tạo theo Hà duyệt; PDF thiếu phần mô tả, chuyên mục chưa có bài chỉ thông báo ngắn theo phạm vi chốt. |
+| ex22 | H+C+J | Đủ theo PDF cuối | Không chạy lại | Phạm vi phần đề/ảnh mẫu hiện có được Hà chốt; không suy yêu cầu không có trong PDF. |
+| ex23 | H+C | Đủ theo PDF cuối | Đã thử Chrome,5 viewport,hover/Tab | PDF dừng giữa câu gradient; phần còn thấy và mẫu đã được đối chiếu; ảnh tận dụng, không nhận khớp tuyệt đối. |
+| ex24 | H+C | Đủ theo PDF cuối | Không chạy lại | Gói Team đọc từ ảnh mẫu; các nút mở thông tin gói demo, không đăng ký/thanh toán thật. |
+| ex25 | H+C+I | Đủ theo PDF cuối | Không chạy lại | Ưu tiên đặc tả văn bản khi mẫu khác; Bootstrap local và ảnh tận dụng. |
+| ex26 | H+C+J | Đủ theo PDF cuối | Không chạy lại | Biểu mẫu CLB demo, không gửi đăng ký tới máy chủ. |
+| ex27 | H+C+I | Đủ theo PDF cuối | Không chạy lại | Modal dùng đúng dữ liệu Card; giá/nội dung là minh họa, không dịch vụ đặt tour thật. |
+| ex28 | H+C+I | Đủ theo PDF cuối | Không chạy lại | Chi phí bị cắt đã được Hà chốt phần đọc được; không thêm khoản bao gồm. |
+| ex29 | H+C | Đủ theo PDF cuối | Không chạy lại | Đúng5 sinh viên, phân trang2/2/1 được Hà duyệt; không tạo thêm sinh viên hoặc giả tổng42. |
+| ex30 | H+C | Đủ theo PDF cuối | Không chạy lại | Admin dùng số liệu mẫu; thêm bài chỉ trong phiên demo, không tạo bài trên LMS. |
+
+Tệp còn thiếu: **không phát hiện theo các yêu cầu có căn cứ ở trên**. Giới hạn không đồng nghĩa lỗi chức năng hoặc yêu cầu bổ sung bắt buộc;không gán “đã nộp/đạt” từ việc đủ tệp. Hồ sơ JSON kiểm kê local tại C:/Windows/Temp/cse122-tools/collection-30-inventory.json. 29 sản phẩm cũ và BTTH01 giữ nguyên,không thao tác LMS.

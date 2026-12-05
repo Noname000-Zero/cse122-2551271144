@@ -71,3 +71,9 @@ Có đủ sáu PDF: ex24 2 trang, ex27 3, ex28 3, ex29 3, ex12 3, ex15 2; tổng
 - ex15: không cần ảnh. Bốn cột×năm hàng được giữ bằng nút ngoặc kết hợp; không bỏ phép toán của đề.
 
 Không sửa mã/ảnh nguồn của ex20 hoặc bài khác. Các ảnh được sao chép độc lập; không hotlink hoặc liên kết sang DuLieuNguon.
+
+## Tài liệu ex23 và căn cứ kiểm kê30 bài
+
+Đã nhận/đọc PDF ex23 gồm2 trang(sách171 và quy chuẩn cuối),mở ảnh mẫu. Phần mô tả dừng giữa câu gradient;không tự nhận thông số không có trong tệp là yêu cầu giảng viên. Sáu ảnh phù hợp có sẵn,được sao chép nguyên byte vào ex23/images,không cần bổ sung tài nguyên. Đề giữ nguyên ngoài Git.
+
+Khi kiểm kê cấu trúc30 bài,đã đọc cây LMS cuối của27 PDF từ ex04 đến ex30. Không có PDF trong DuLieuNguon/ex01,ex02,ex03 nên ba bài này chỉ đối chiếu cấu trúc chung;không tự khẳng định đã đọc đề riêng. Kết quả và giới hạn theo từng bài trong VERIFICATION.md;đây là kiểm kê tệp,không phải kiểm thử lại30 bài.
