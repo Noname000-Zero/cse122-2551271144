@@ -54,3 +54,7 @@ Có đủ sáu PDF: ex13 2 trang, ex30 4 trang, ex18 3 trang, ex16 3 trang, ex19
 Bản nháp và PDF/BoSung gốc vẫn ngoài Git; chỉ các bài đủ tài nguyên, đã kiểm tra cùng tài liệu quản lý được push.
 
 Cập nhật ex13: Hà đã đồng ý tự tạo bộ LED GIF. Sản phẩm có đủ10 ảnh số và1 GIF hai chấm nhấp nháy trong ex13/images; không còn chờ ảnh hoặc chờ quyết định. Không nhận là bộ ảnh gốc của đề.
+
+## Hoàn thiện ex18/ex19 sau khi nhận ảnh trực tiếp trong sản phẩm
+
+Hà đã đặt dien-dien-3286.jpg tại ex18/images và 0sm6ao7xebt1693753714201.jpg tại ex19/images. Đã kiểm kê mới toàn bộ hai thư mục và mở cả hai ảnh thật; không chỉ tìm trong DuLieuNguon. Hai bản sao chuẩn hóa dùng trong sản phẩm: ex18/images/sesbania-flowers.jpg và ex19/images/mui-ne-sand-dunes.jpg, cùng SHA-256 với ảnh ban đầu. Ảnh ban đầu giữ nguyên tại chỗ, ignore riêng để không commit trùng; không xóa hoặc ghi đè. Bỏ ignore cấp thư mục ex18/ex19, hai bài không còn là nháp thiếu ảnh. README nhận tài nguyên của cả hai bài đã cập nhật đủ tài nguyên; đề gốc vẫn ngoài Git.

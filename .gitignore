@@ -7,6 +7,7 @@
 DuLieuNguon/**
 !DuLieuNguon/README.md
 
-# Local drafts awaiting required image assets
-/ex18/
-/ex19/
+
+# Preserve original supplied images locally; publish normalized copies only
+/ex18/images/dien-dien-3286.jpg
+/ex19/images/0sm6ao7xebt1693753714201.jpg

@@ -448,3 +448,55 @@ PDF không đưa thông số riêng từng hiệu ứng. Các tham số sau là 
 - Kiểm tra syntax JS, CSS/ảnh/script/neo tương đối, mục lục và hash6 PDF trước commit. Bootstrap CSS ex30 giống bản chính thức5.3.3 đã có trong bộ sưu tập, có LICENSE MIT, không tải CDN khi chạy. Không sửa tệp bài cũ hoặc BTTH01.
 - Chỉ đưa **ex13/ex30/ex16/ex20** và hồ sơ quản lý vào commit/push. ex18/ex19 ignore riêng, giữ đầy đủ nháp local; PDF/CV/BoSung nguồn tiếp tục ngoài Git. Không công khai vùng chờ, không thực hiện nộp LMS, không nhận là đã được chấm đạt.
 - Kết quả giới hạn ở Chrome/các viewport đã nêu; không bao phủ phần đề không được cung cấp hoặc kiểm thử đa trình duyệt. ex18/ex19 cần ảnh thật trước khi xác nhận hoàn thiện.
+
+
+## Hoàn thiện ex18 và ex19 với ảnh Hà bổ sung trực tiếp
+
+**Kết luận hiện hành: ex18 và ex19 đã hoàn thiện, qua kiểm tra trong phạm vi đề và ảnh mẫu hiện có; không còn thiếu ảnh.** Kết luận này thay trạng thái nháp local/thiếu ảnh ở lần kiểm kê trước. Các bài khác và BTTH01 giữ nguyên.
+
+### Kiểm kê ảnh thực tế và bảo toàn nguồn
+
+Kiểm kê đệ quy mới cả ex18/images và ex19/images, không chỉ DuLieuNguon: mỗi thư mục có đúng1 tệp ảnh Hà vừa bổ sung, không có ảnh khác trong thư mục con. Đã mở cả hai tệp để nhận diện trước khi tích hợp.
+
+| Bài | Tệp Hà bổ sung trực tiếp | Tệp sản phẩm dùng | Nội dung/kích thước |
+| --- | --- | --- | --- |
+| ex18 | ex18/images/dien-dien-3286.jpg | ex18/images/sesbania-flowers.jpg | Hoa vàng thành chùm trên cành lá xanh; JPEG1200×900,159.053byte; giữ watermark có sẵn |
+| ex19 | ex19/images/0sm6ao7xebt1693753714201.jpg | ex19/images/mui-ne-sand-dunes.jpg | Đồi cát vàng cạnh mặt nước do Hà cung cấp cho bài Mũi Né; JPEG800×535,75.276byte |
+
+Chỉ sao chép nguyên byte thành tên tiếng Anh, không đổi đuôi giả, không cắt/nén ảnh hoặc xóa watermark. Hai tệp ban đầu giữ nguyên tên và nội dung ngay trong images trên máy; SHA-256 trước/sau khớp bản sao. Bỏ ignore cấp bài và ignore riêng đúng hai tên tệp ban đầu để tránh commit trùng; mã HTML/CSS, ảnh chuẩn hóa và assets.md được đồng bộ. Hồ sơ hash và nguồn ở ex18/assets.md, ex19/assets.md. Không tự gán tác giả/giấy phép mở; mẫu PDF lỗi ảnh nên không khẳng định trùng tuyệt đối ảnh gốc đề.
+
+### Đối chiếu đầy đủ ex18 —3 trang PDF
+
+Đọc lại trang138–139 và quy chuẩn cuối, xem lại cả ba trang render; PDF có cùng hash với bản đã đọc. Giữ văn bản và bố cục bản nháp, chỉ thay vùng chờ bằng img thật và xóa CSS vùng chờ không còn dùng.
+
+| Yêu cầu | Kết quả thực tế |
+| --- | --- |
+| h1 + span, tiêu đề30px#E65100, dòng2 .6em/400/display:block | Đúng hai dòng Bông điên điển / Món ngon mùa nước nổi; đo30px và18px |
+| Grid2fr1fr, gap24px, trái2 đoạn/phải ảnh | Đo tỉ lệ2:1 tại1366 và768px; đối chiếu chính xác toàn bộ2 đoạn theo trang139 |
+| Drop cap chỉ đoạn đầu p:first-of-type::first-letter | Chữ M màu cam,48px(3rem),float:left; đoạn2 không nhận dropcap |
+| Ảnh điên điển thật, bo8px | sesbania-flowers.jpg tải local,1200×900; giữ đúng tỷ lệ4:3,bo8px |
+| Aside viền2px solid#2E7D32, nền#f4fbf4, tiêu đề xanh nghiêng | Đúng computed style và ảnh chụp |
+| ul columns2, đủ7 mục đúng thứ tự | Đúng Bánh tráng Mỹ Lồng/bánh phồng Sơn Đốc (cùng1 mục), Dồi lươn rim nước cốt dừa, Bún mắm, Bún nước lèo Sóc Trăng, Nem lai Vung, Cốm dẹp, Bưởi Tân Triều |
+| LMS index.html + css/style.css + images/, đường dẫn tương đối | Đúng; không CSS inline, không script hoặc ảnh tải ngoài |
+
+### Đối chiếu đầy đủ ex19 —2 trang PDF
+
+Đọc lại trang145 và quy chuẩn cuối, xem lại cả hai trang render; PDF không đổi hash. Phần mô tả gốc vẫn cắt giữa câu sau “du”; hai đoạn đọc được trong ảnh mẫu đã được chép và đối chiếu chính xác. Không tự tạo phần mô tả giảng viên không cung cấp hoặc thêm bài viết mới.
+
+| Yêu cầu hiện có | Kết quả thực tế |
+| --- | --- |
+| Grid300px1fr ảnh trái, nội dung phải | Đo cột trái300px tại1366/768; giữ vị trí hai cột desktop |
+| Ảnh đồi cát bo8px và box-shadow | mui-ne-sand-dunes.jpg tải local800×535; đúng tỷ lệ,bo8px và có shadow |
+| Tiêu đề28px#C9A227, hai lớp text-shadow | Đúng chữ Mũi Né – Huyền bí và quyến rũ; đo28px và xác minh cả hai lớp bóng |
+| Khung2px dashed#E07B00, radius8,2 đoạn | Đúng computed style; văn bản giữ đúng phần đọc được trong mẫu |
+| Từ khóa Phan Thiết/Hòn Rơm nổi bật | Đúng hai strong, in đậm đỏ theo mẫu |
+| LMS index.html + css/style.css + images/, đường dẫn tương đối | Đúng; không CSS inline/script/tài nguyên ngoài |
+
+### Kiểm tra trình duyệt và bàn giao
+
+- Chrome thật qua Playwright ở1366×900,768×900,390×900,320×900: **8 ca bố cục**; cả hai ảnh decode thành công, không méo tỷ lệ, không tràn ngang hoặc lỗi JavaScript/request. Mobile chuyển bài viết1 cột; danh sách ex18 chuyển1 cột để đọc dễ hơn, desktop vẫn đúng2 cột đề yêu cầu.
+- Đã mở ảnh gốc riêng và xem screenshot sản phẩm desktop/mobile. Không còn phần tử pending-image hoặc thông báo Bản nháp/Chờ ảnh trong hai bài. Hai trang là nội dung tĩnh theo đề, không thêm nút hoặc liên kết dịch vụ giả.
+- Cập nhật mục lục gốc/README thành link thật tới hai bài, kiểm tra link mở đúng; cập nhật kiểm kê nguồn và README trong BoSung để không tiếp tục yêu cầu ảnh đã nhận.
+- Chỉ commit/push ex18,ex19 và hồ sơ quản lý liên quan. Không sửa mã bài khác, không đưa PDF/CV/BoSung gốc lên Git. Hai ảnh ban đầu vẫn giữ local tại đúng chỗ Hà đặt. Không thao tác nộp LMS.
+
+Giới hạn: ảnh do Hà cung cấp, không xác nhận trùng tuyệt đối ảnh mẫu lỗi tải; ex19 vẫn thiếu phần mô tả không có trong PDF, chỉ đối chiếu được nội dung hiện có và ảnh mẫu. Chưa kiểm thử đa trình duyệt hoặc được LMS chấm. Công cụ và kết quả kiểm tra tại C:/Windows/Temp/cse122-tools/final-ex18-ex19-tests.json; không commit file tạm.

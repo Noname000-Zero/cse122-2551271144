@@ -21,9 +21,9 @@ Mở index.html ở thư mục gốc bằng trình duyệt để chọn bài; ho
 | ex22 | [Chuyển đổi giao diện Sáng / Tối](ex22/index.html) | Đã kiểm tra chuyển màu và bàn phím; phạm vi đề + ảnh mẫu được Hà chốt |
 | ex13 | [Đồng hồ số điện tử](ex13/index.html) | Đã kiểm tra thời gian, rollover và interval; dùng11 GIF LED tự tạo theo Hà duyệt |
 | ex30 | [Bảng điều khiển quản trị](ex30/index.html) | Đã kiểm tra desktop/mobile, sidebar, progress và thêm bài tập demo |
-| ex18 | Bông điên điển — nháp local tại ex18/index.html | Đã có nội dung và bố cục; thiếu 1 ảnh hoa điên điển |
+| ex18 | [Bông điên điển](ex18/index.html) | Đã có ảnh Hà bổ sung; kiểm tra đủ nội dung, bố cục và desktop/mobile |
 | ex16 | [Danh sách việc cần làm](ex16/index.html) | Đã kiểm tra thêm, đánh dấu, xóa, bộ đếm và dữ liệu rỗng; không lưu sau tải lại |
-| ex19 | Mũi Né — nháp local tại ex19/index.html | Đã có phần đọc được từ đề/mẫu; thiếu 1 ảnh đồi cát Mũi Né |
+| ex19 | [Mũi Né – Huyền bí và quyến rũ](ex19/index.html) | Đã có ảnh Hà bổ sung; kiểm tra theo đề/mẫu hiện có và desktop/mobile |
 | ex20 | [Phòng thí nghiệm hiệu ứng ảnh](ex20/index.html) | Đã kiểm tra đủ 13 hiệu ứng, gồm SVG Wave thật; dùng ảnh hoa hồng local sẵn có |
 | BTTH01 | [Hướng dẫn](BTTH01/README.md) | Giữ nguyên |
 
@@ -41,6 +41,8 @@ Mở index.html ở gốc hoặc trực tiếp exNN/index.html bằng Chrome. ex
 
 ## Đợt ex13, ex30, ex18, ex16, ex19, ex20
 
-Đã đọc đủ16 trang của sáu PDF, gồm cả quy chuẩn nộp. ex13, ex30, ex16 và ex20 hoàn thiện, đã kiểm tra và thuộc đợt commit/push này; đối chiếu trạng thái đồng bộ bằng lịch sử GitHub. ex18/ex19 chỉ giữ local, không công khai các vùng chờ. ex13 đã được Hà duyệt tự tạo bộ11 GIF LED thay thế. Hướng dẫn tài nguyên cụ thể nằm ở DuLieuNguon/ex13/BoSung, ex18/BoSung và ex19/BoSung; không sửa đề gốc.
+Đã đọc đủ16 trang của sáu PDF, gồm cả quy chuẩn nộp. ex13, ex30, ex16 và ex20 đã hoàn thiện và đồng bộ ở đợt đầu; ex18/ex19 hoàn thiện sau khi Hà bổ sung ảnh trực tiếp vào images của hai bài. Cả sáu bài đã kiểm tra; đối chiếu trạng thái đồng bộ bằng lịch sử GitHub. ex13 đã được Hà duyệt tự tạo bộ11 GIF LED thay thế. Hướng dẫn tài nguyên cụ thể nằm ở DuLieuNguon/ex13/BoSung, ex18/BoSung và ex19/BoSung; không sửa đề gốc.
 
 Mở index.html gốc để chọn bài hoặc mở trực tiếp exNN/index.html. ex30 dùng Bootstrap local kèm giấy phép MIT, không cần cài đặt. Số liệu Admin là dữ liệu minh họa từ đề; thao tác thêm bài chỉ trong phiên demo. To-do dùng dữ liệu mẫu theo ảnh đề và không lưu sau tải lại vì đề không yêu cầu. Không thao tác nộp LMS.
+
+ex18/ex19 hiện không còn thiếu tài nguyên bắt buộc. Đã chuẩn hóa bản sao ảnh thành sesbania-flowers.jpg và mui-ne-sand-dunes.jpg, giữ nguyên hai tệp ban đầu trên máy. Ảnh do Hà cung cấp, không khẳng định trùng tuyệt đối ảnh mẫu PDF bị lỗi; hồ sơ tại ex18/assets.md và ex19/assets.md.
