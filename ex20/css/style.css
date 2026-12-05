@@ -1,0 +1,144 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #080f13;
+  padding: 32px 20px;
+  color: #fff;
+  font:
+    16px/1.5 Arial,
+    sans-serif;
+}
+main {
+  max-width: 900px;
+  margin: auto;
+  text-align: center;
+}
+.image-stage {
+  width: min(100%, 420px);
+  margin: auto;
+  background: #1c2226;
+  border-radius: 12px;
+  padding: 24px 32px;
+  overflow: hidden;
+}
+.image-stage img {
+  display: block;
+  width: 100%;
+  max-width: 236px;
+  height: auto;
+  margin: 0 auto;
+  transition:
+    filter 0.3s,
+    transform 0.3s,
+    opacity 0.3s,
+    clip-path 0.3s;
+  filter: none;
+  transform: none;
+  opacity: 1;
+}
+.metal-text {
+  font-style: italic;
+  font-size: 28px;
+  line-height: 1.2;
+  margin: 18px 0 0;
+  background: linear-gradient(
+    115deg,
+    #b68108,
+    #fff1a5,
+    #d4a51d,
+    #fff1a5,
+    #986500
+  );
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+}
+.effect-controls {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 24px;
+}
+.effect-controls button {
+  border: 1px solid #36424a;
+  border-radius: 6px;
+  padding: 7px 14px;
+  background: #202a31;
+  color: #fff;
+  font: inherit;
+  cursor: pointer;
+}
+.effect-controls button.active {
+  background: #0d6efd;
+  border-color: #0d6efd;
+}
+.effect-controls button:focus-visible {
+  outline: 3px solid #93c5fd;
+  outline-offset: 3px;
+}
+.filter-definitions {
+  position: absolute;
+  pointer-events: none;
+}
+#effect-image.effect-gray {
+  filter: grayscale(1);
+}
+#effect-image.effect-xray {
+  filter: grayscale(1) invert(1) contrast(1.25);
+}
+#effect-image.effect-invert {
+  filter: invert(1);
+}
+#effect-image.effect-flip-h {
+  transform: scaleX(-1);
+}
+#effect-image.effect-flip-v {
+  transform: scaleY(-1);
+}
+#effect-image.effect-glow {
+  filter: drop-shadow(0 0 12px #ffde59);
+}
+#effect-image.effect-shadow {
+  filter: drop-shadow(8px 8px 2px #000);
+}
+#effect-image.effect-bold-shadow {
+  filter: drop-shadow(12px 12px 0 #000) drop-shadow(0 0 4px #000);
+}
+#effect-image.effect-drop-shadow {
+  filter: drop-shadow(-8px 10px 6px #22d3ee);
+}
+#effect-image.effect-blur {
+  filter: blur(3px);
+}
+#effect-image.effect-wave {
+  filter: url("#song");
+}
+#effect-image.effect-mask {
+  clip-path: ellipse(45% 46% at 50% 50%);
+}
+#effect-image.effect-alpha {
+  opacity: 0.4;
+}
+@media (max-width: 420px) {
+  body {
+    padding: 24px 12px;
+  }
+  .image-stage {
+    padding: 22px;
+  }
+  .effect-controls {
+    gap: 6px;
+  }
+  .effect-controls button {
+    padding: 7px 10px;
+    font-size: 14px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .image-stage img {
+    transition: none;
+  }
+}

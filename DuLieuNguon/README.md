@@ -39,3 +39,18 @@ PDF ex21 chỉ có mô tả đầu và PDF ex22 dừng giữa câu trước tran
 ## Cập nhật ex21 sau khi Hà duyệt tài nguyên tự tạo
 
 Không còn yêu cầu bổ sung bốn ảnh không xác định được từ đề. Sản phẩm có bốn SVG tự tạo trong ex21/images, gồm biểu tượng lập trình trung tính, họa tiết banner và hai banner học HTML/CSS, JavaScript. Không nhận là logo đơn vị thật hoặc ảnh gốc mẫu. PDF và các tài liệu nguồn vẫn giữ nguyên ngoài Git.
+
+## Kiểm kê ex13, ex30, ex18, ex16, ex19, ex20 — 05/12/2026
+
+Có đủ sáu PDF: ex13 2 trang, ex30 4 trang, ex18 3 trang, ex16 3 trang, ex19 2 trang, ex20 2 trang; tổng16 trang. Đã đọc mọi trang và đối chiếu ảnh mẫu, ưu tiên cấu trúc LMS ở trang cuối. Không có sản phẩm sáu bài này trước khi triển khai. Hash PDF trước/sau không đổi.
+
+- ex13: thiếu10 GIF chữ số0–9 và1 GIF dấu hai chấm nhấp nháy; ảnh mẫu lỗi nên chưa xác định thiết kế LED. BoSung/README.md có yêu cầu cụ thể; đã hỏi về phương án tự tạo, chưa coi là được duyệt. Logic đồng hồ đã làm và kiểm tra, bản nháp chưa push.
+- ex30: không cần ảnh. Dùng bản Bootstrap5.3.3 local có sẵn; giữ bản độc lập và LICENSE MIT.
+- ex18: thiếu1 ảnh bông điên điển vàng. Đã chép đủ2 đoạn và7 mục ẩm thực theo đề; nháp local chờ ảnh, hướng dẫn tại BoSung/README.md.
+- ex16: không cần ảnh, không có yêu cầu lưu dữ liệu sau tải lại. Dữ liệu ban đầu là ba việc mẫu nhìn thấy trong PDF.
+- ex19: thiếu1 ảnh đồi cát Mũi Né; hướng dẫn cụ thể tại BoSung/README.md. Phần mô tả cắt giữa câu nhưng hai đoạn đọc được trong ảnh mẫu; đã chép phần đó, không tự viết nội dung du lịch.
+- ex20: đã mở ảnh rose.jpg hiện có của ex05 (hoa hồng đỏ trên nền hồng), sao chép riêng sang ex20/images/rose.jpg. Giữ JPG thật; không giả thành hoahong.gif và không khẳng định ảnh gốc trùng mẫu. Không sửa ảnh nguồn/bài cũ.
+
+Bản nháp và PDF/BoSung gốc vẫn ngoài Git; chỉ các bài đủ tài nguyên, đã kiểm tra cùng tài liệu quản lý được push.
+
+Cập nhật ex13: Hà đã đồng ý tự tạo bộ LED GIF. Sản phẩm có đủ10 ảnh số và1 GIF hai chấm nhấp nháy trong ex13/images; không còn chờ ảnh hoặc chờ quyết định. Không nhận là bộ ảnh gốc của đề.

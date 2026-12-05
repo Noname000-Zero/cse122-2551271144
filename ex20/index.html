@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Phòng thí nghiệm hiệu ứng ảnh</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <main>
+      <div class="image-stage">
+        <img
+          id="effect-image"
+          class="effect-gray"
+          src="images/rose.jpg"
+          alt="Hoa hồng đỏ trên nền hồng"
+        />
+        <p class="metal-text">Special For You</p>
+      </div>
+      <div class="effect-controls" role="group" aria-label="Chọn hiệu ứng ảnh">
+        <button
+          type="button"
+          data-effect="gray"
+          aria-pressed="true"
+          class="active"
+        >
+          Gray</button
+        ><button type="button" data-effect="xray" aria-pressed="false">
+          Xray</button
+        ><button type="button" data-effect="invert" aria-pressed="false">
+          Invert</button
+        ><button type="button" data-effect="flip-h" aria-pressed="false">
+          FlipH</button
+        ><button type="button" data-effect="flip-v" aria-pressed="false">
+          FlipV</button
+        ><button type="button" data-effect="glow" aria-pressed="false">
+          Glow</button
+        ><button type="button" data-effect="shadow" aria-pressed="false">
+          Shadow</button
+        ><button type="button" data-effect="bold-shadow" aria-pressed="false">
+          Bold Shadow</button
+        ><button type="button" data-effect="drop-shadow" aria-pressed="false">
+          DropShadow</button
+        ><button type="button" data-effect="blur" aria-pressed="false">
+          Blur</button
+        ><button type="button" data-effect="wave" aria-pressed="false">
+          Wave</button
+        ><button type="button" data-effect="mask" aria-pressed="false">
+          Mask</button
+        ><button type="button" data-effect="alpha" aria-pressed="false">
+          Alpha
+        </button>
+      </div>
+      <svg
+        class="filter-definitions"
+        xmlns="http://www.w3.org/2000/svg"
+        width="0"
+        height="0"
+        aria-hidden="true"
+        focusable="false"
+      >
+        <defs>
+          <filter
+            id="song"
+            x="-15%"
+            y="-15%"
+            width="130%"
+            height="130%"
+            color-interpolation-filters="sRGB"
+          >
+            <feTurbulence
+              type="fractalNoise"
+              baseFrequency="0.012 0.065"
+              numOctaves="1"
+              seed="7"
+              result="noise"
+            />
+            <feDisplacementMap
+              in="SourceGraphic"
+              in2="noise"
+              scale="18"
+              xChannelSelector="R"
+              yChannelSelector="G"
+            />
+          </filter>
+        </defs>
+      </svg>
+    </main>
+    <script src="js/script.js"></script>
+  </body>
+</html>

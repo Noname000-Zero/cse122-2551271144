@@ -1,0 +1,80 @@
+@import url("bootstrap.min.css");
+body {
+  background: #f1f4f8;
+}
+.sidebar {
+  width: 230px;
+  flex: 0 0 230px;
+}
+.sidebar h5 {
+  font-size: 20px;
+}
+main {
+  min-width: 0;
+}
+.progress {
+  height: 6px;
+  margin-top: 12px;
+}
+.progress-students {
+  width: 80%;
+}
+.progress-submitted {
+  width: 75%;
+}
+.progress-pending {
+  width: 25%;
+}
+.progress-average {
+  width: 78%;
+}
+.list-group-item .badge {
+  align-self: center;
+}
+.dashboard-heading button {
+  flex-shrink: 0;
+}
+.card-header {
+  margin: 0;
+}
+.detail-panel {
+  scroll-margin-top: 20px;
+}
+[hidden] {
+  display: none !important;
+}
+dialog {
+  width: min(440px, calc(100% - 32px));
+  border: 1px solid #cbd5e1;
+  border-radius: 12px;
+  padding: 24px;
+}
+dialog::backdrop {
+  background: #0f172a66;
+}
+#assignment-list li {
+  overflow-wrap: anywhere;
+}
+@media (max-width: 767px) {
+  .sidebar {
+    width: 100%;
+    flex-basis: 100%;
+  }
+  .sidebar .nav {
+    flex-direction: row !important;
+    flex-wrap: wrap;
+  }
+  .dashboard-heading {
+    flex-wrap: wrap;
+  }
+  .dashboard-heading h3 {
+    font-size: 24px;
+  }
+  .list-group-item {
+    flex-wrap: wrap;
+  }
+  .list-group-item .badge {
+    white-space: normal;
+    text-align: left;
+  }
+}

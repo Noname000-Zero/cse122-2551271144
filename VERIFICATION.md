@@ -341,3 +341,110 @@ SVG được Codex tạo trực tiếp bằng mã vector theo yêu cầu Hà, kh
 - Bỏ ignore riêng /ex21/, cập nhật mục lục và README nhận tài nguyên để không tiếp tục báo thiếu ảnh. Chỉ commit sản phẩm ex21 và hồ sơ quản lý liên quan; không sửa mã bài khác, không đưa PDF/CV/BoSung gốc lên Git.
 
 Giới hạn: tài nguyên là bản thay thế được Hà duyệt, không phải phục dựng ảnh gốc. Đề chỉ có phần mô tả/ảnh mẫu hiện có; chưa kiểm thử đa trình duyệt hoặc được LMS chấm. Không thao tác nộp LMS. Bộ kiểm tra/screenshot nằm trong C:/Windows/Temp/cse122-tools, không commit công cụ tạm.
+
+
+## Ex13, ex30, ex18, ex16, ex19, ex20 — 05/12/2026
+
+Kết quả hiện hành: **ex13, ex30, ex16, ex20 hoàn thiện và qua kiểm tra; ex18, ex19 là nháp local còn thiếu ảnh**. Không coi vùng chờ là bài hoàn thành. Không sửa sản phẩm cũ hoặc BTTH01; không nộp LMS.
+
+### Kiểm kê và nguồn đối chiếu
+
+- Bắt đầu từ main sạch, đúng remote Noname000-Zero/cse122-2551271144. Đã đọc lại quy tắc hiện hành2.4 và DuLieuNguon/Chung/README.md. Chưa có sản phẩm sáu bài này trước đợt triển khai.
+- Đọc đủ16 trang và render tất cả trang PDF, gồm quy chuẩn cuối: ex13 2 trang (sách99 + LMS), ex30 4 (217–219 + LMS), ex18 3 (138–139 + LMS), ex16 3 (119–120 + LMS), ex19 2 (145 + LMS), ex20 2 (150 + LMS). Đã mở xem ảnh mẫu của cả sáu bài; không suy nội dung từ số bài.
+- ex30 trang217 còn đuôi ví dụ phân trang của bài trước: không đưa thành yêu cầu ex30. Ảnh mẫu ex30 khác phần đặc tả ở tiêu đề, menu, nút và phần trăm; ưu tiên nội dung nêu rõ ở trang218–219.
+- ex13 dừng sau mô tả khung/GIF rồi sang LMS; lời chào chỉ thể hiện trong mẫu. ex19 dừng giữa câu mô tả đoạn1; hai đoạn vẫn đọc được trong ảnh mẫu, đã chép từ mẫu và ghi rõ căn cứ. Không khẳng định đã đọc phần không có trong PDF.
+- Kiểm kê toàn bộ tài nguyên local: chưa có bộ11 GIF, ảnh điên điển hoặc đồi cát Mũi Né. Ảnh mẫu tương ứng bị lỗi tải, không dùng ảnh lỗi làm sản phẩm. ex20 đã có ảnh hoa hồng thật phù hợp trong ex05, đã mở và sao chép độc lập. Mọi PDF và ảnh nguồn cũ giữ nguyên, hash PDF trước/sau khớp.
+
+### Ex13 — đồng hồ GIF, hoàn thiện theo phạm vi hiện có và phương án Hà duyệt
+
+Hà đã xác nhận **đồng ý tự tạo bộ GIF LED**. Trạng thái nháp/thiếu GIF ghi lúc kiểm kê ban đầu được thay bằng kết quả đã đủ tài nguyên hiện tại. Không còn yêu cầu Hà tìm bộ ảnh chưa xác định từ mẫu.
+
+| Tiêu chí | Đối chiếu sản phẩm | Kết quả |
+| --- | --- | --- |
+| Nền đen, hh:mm:ss gồm6 chữ số và2 dấu hai chấm | Sáu img chữ số và2 img colon.gif trong khung #000; có aria-label thời gian đồng bộ | Qua kiểm tra |
+| GIF00–09, chữ số ánh xạ Math.floor(n/10) và n%10 | Đúng10 tệp GIF89a64×100; mở/giải mã đủ10 trên Chrome; đã xem cả10 hình chữ số | Qua kiểm tra |
+| Hai chấm nhấp nháy | colon.gif24×100,2frame, mỗi frame0.5giây, lặp vô hạn; chụp thực tế ghi nhận2 trạng thái khác nhau | Hoạt động thật |
+| setInterval1000, hiển thị ngay khi mở | update() chạy trước tạo interval; luôn lấy new Date thay vì tự cộng giây | Qua kiểm tra |
+| Không phát sinh nhiều interval | start() có guard, stop() dọn timer; pagehide dừng/pageshow khởi động lại; tải lại script không tạo interval thứ hai | Đo được1 timer chạy,0 khi stop |
+| Chuyển phút/giờ/ngày | Thử09:59:58→10:00:00,10:03:59→10:04:00,11:59:59→12:00:00,17:59:59→18:00:00,23:59:59→00:00:00 bằng đồng hồ giả trong trình duyệt | Đúng từng chữ số/thời gian |
+| Lời chào theo giờ | Mẫu thể hiện Chào buổi sáng; lựa chọn triển khai: trước12 sáng,12–17 chiều,18–23 tối | Đã thử các ranh giới; ngưỡng là lựa chọn triển khai, không nhận là đặc tả bị thiếu |
+| Cấu trúc LMS | index.html, css/style.css, js/script.js, images/; dấu hai chấm đổi tên tiếng Anh colon.gif thay haicham.gif cũ | Đúng đường dẫn tương đối |
+
+GIF LED đỏ#FF3B30 trên nền đen, thanh tắt#220908, do Codex tạo bằng mã vector vị trí/raster hóa thành ảnh GIF thật, không dùng ảnh bên thứ ba hoặc đổi đuôi giả. Màu/nét gốc không xác định từ PDF; không khẳng định khớp tuyệt đối mẫu. Nguồn và phương án tự tạo tại ex13/assets.md. Giới hạn: không xác minh các yêu cầu nằm ngoài tệp PDF được cung cấp; chưa thử đa trình duyệt.
+
+### Ex30 — Admin Dashboard, hoàn thiện và đã kiểm tra
+
+| Tiêu chí trang218–219 | Sản phẩm/kiểm tra | Kết quả |
+| --- | --- | --- |
+| Bootstrap5.3, container-fluid > row min-vh-100, sidebar230px và main.col.p-4 | Bootstrap5.3.3 CSS thật lưu local; desktop đo sidebar230px, main co giãn; mobile sidebar lên trên | Qua kiểm tra |
+| aside.bg-dark.text-white.p-3; h5.fw-bold.border-bottom.pb-2 | Đúng lớp và chữ CSE.TLU Admin | Qua đối chiếu |
+| ul.nav.flex-column.gap-1,4 mục Tổng quan/Sinh viên/Bài tập/Báo cáo | Đúng tên/lớp; click tới mục có nội dung, cập nhật active/aria-current, không link chết | Qua thao tác cả4 mục |
+| h3.fw-bold.mb-0 Bảng điều khiển học phần Web; nút + Thêm bài tập btn-primary btn-sm | Đúng tiêu đề/nút; mở dialog thêm tên bài minh họa, kiểm tra rỗng/khoảng trắng; thêm text an toàn; Hủy/Escape hoạt động | Qua kiểm tra |
+| row.g-3.mb-4,4 cột col-md-3, số128/96/32/7.8 với màu primary/success/warning/danger | Đúng số/lớp màu theo đặc tả; chỉ dùng số liệu được cho, không tự tạo danh sách sinh viên | Qua đối chiếu |
+| Progress80/75/25/78%, các màu tương ứng | Đo chiều rộng thanh và aria-valuenow khớp; width nằm trong CSS ngoài | Qua kiểm tra |
+| card.shadow-sm Tiến độ theo chương; list-group-flush và4 dòng justify-content-between | Đủ Chương1:HTML5 Cơ bản—Hoàn thành100%; Chương2:JavaScript DOM—Đang học85%; Chương3:CSS3 Hiện đại—Đang học70%; Chương4:Bootstrap5—Mới mở50%; đúng badge success/primary/info/warning | Qua đối chiếu |
+| Cấu trúc LMS và tài nguyên | index.html + css/style.css; thêm js/script.js phục vụ tương tác Hà yêu cầu, Bootstrap CSS và LICENSE MIT local | Độc lập, không cần backend |
+
+Số liệu là **demo theo đề**, được ghi trên giao diện. Thêm bài chỉ tồn tại trong phiên thực hành, không tạo trên LMS và không tự thay các số thống kê mẫu thành dữ liệu dịch vụ thật. Sidebar mở tóm tắt số liệu được cho/danh sách bài demo; không dựng danh tính sinh viên. Hộp thoại và các phần tóm tắt là lựa chọn triển khai để điều khiển có tác dụng; không nhận đây là yêu cầu chức năng chi tiết của PDF. Không thêm nút Xuất báo cáo/3 bài mới từ ảnh mẫu vì phần đặc tả yêu cầu nút + Thêm bài tập. Không kết nối máy chủ hoặc lưu sau tải lại.
+
+### Ex18 — bố cục/nội dung đã làm, chưa hoàn thành vì thiếu1 ảnh
+
+| Tiêu chí | Đối chiếu nháp local | Trạng thái |
+| --- | --- | --- |
+| h1 + span,30px cam#E65100; dòng2 .6em/400/display:block | Đúng hai dòng Bông điên điển / Món ngon mùa nước nổi | Đã kiểm tra |
+| Grid2fr1fr, gap24px | Cột trái2 đoạn nguyên văn theo trang139; phải chờ ảnh | Bố cục đã kiểm tra |
+| Chỉ dropcap đoạn đầu, màu cam3rem, dùng first-of-type::first-letter | Chữ M được phóng48px và float; đoạn2 không nhận dropcap | Đã kiểm tra selector và computed style |
+| Ảnh Diendien.jpg bo8px | Chưa có ảnh hoa điên điển vàng; chỉ vùng chờ có nhãn, không img lỗi | **Chưa hoàn thành** |
+| Aside viền2px#2E7D32, nền#f4fbf4, tiêu đề nghiêng xanh, ul columns2 | Đủ7 mục theo đúng thứ tự/nội dung đề; desktop2 cột, mobile1 cột để đọc | Đã kiểm tra phần có dữ liệu |
+
+Cần1 ảnh đúng hoa điên điển vàng, gợi ý sesbania-flowers.jpg (JPG/PNG/WebP), hướng dẫn tại DuLieuNguon/ex18/BoSung/README.md. Mẫu PDF lỗi ảnh nên không xác định góc chụp gốc; không yêu cầu Hà tìm khớp một ảnh không nhìn thấy. Chưa commit/push ex18.
+
+### Ex16 — To-do List, hoàn thiện và đã kiểm tra
+
+| Tiêu chí | Sản phẩm/kiểm tra | Kết quả |
+| --- | --- | --- |
+| Khung600px trắng radius12, overflow:hidden, shadow0 14px34px rgba(0,0,0,.1) | Đúng CSS và đo600px desktop; mobile co theo màn hình | Qua kiểm tra |
+| Header tím#6d28d9 trắng, padding18px24px, tiêu đề và mô tả | Đúng chữ và màu/bố cục trong mẫu | Qua đối chiếu |
+| Form input flex1 + nút Thêm, hỗ trợ Enter, xóa input sau thêm | Thử cả nút và Enter; trim tên, chặn rỗng/toàn khoảng trắng bằng thông báo; giữ focus nhập | Qua kiểm tra |
+| Mảng trạng thái, toggle từ dòng hoặc ô vuông | Ba việc ban đầu theo mẫu; click text/checkbox và Space chỉ đổi trạng thái1 lần; checked/class đồng bộ | Qua kiểm tra |
+| done: ô tím, chữ gạch ngang xám#9ca3af; li viền1px dashed#ede9fe | Đúng lớp và CSS; cập nhật bộ đếm ngay | Qua kiểm tra |
+| Xoá nền#fde2e2 chữ#b91c1c radius6 padding5px12px | Xóa việc đã xong hoặc chưa xong không toggle nhầm; thử xóa toàn bộ | Qua kiểm tra |
+| Chân danh sách Còn X việc chưa hoàn thành | Đúng sau thêm, toggle và xóa; danh sách rỗng có thông báo và số0 | Qua kiểm tra |
+| Nội dung nhập và lưu sau reload | textContent giữ HTML như văn bản; đề không yêu cầu persistence nên chỉ dùng bộ nhớ phiên, reload trở về3 việc mẫu | Đúng phạm vi |
+| Cấu trúc LMS | index.html + css/style.css + js/script.js; không ảnh ngoài | Đúng |
+
+Các việc mẫu lấy từ ảnh PDF (Đọc chương HTML5 cơ bản, Làm bài tập CSS Grid, Quay video OBS nộp bài), không phải khẳng định công việc thực của Hà; việc OBS trong ví dụ không dẫn tới thao tác nộp LMS. Không thực hiện lưu ngoài trình duyệt hoặc backend.
+
+### Ex19 — nội dung/bố cục đã làm, chưa hoàn thành vì thiếu1 ảnh
+
+| Tiêu chí hiện có | Đối chiếu nháp local | Trạng thái |
+| --- | --- | --- |
+| Grid300px1fr ảnh trái/chữ phải; ảnh radius8 và shadow | Đo cột300px desktop; mobile1 cột; CSS ảnh chuẩn bị sẵn nhưng chưa ảnh thật | Thiếu ảnh |
+| Tiêu đề Mũi Né – Huyền bí và quyến rũ,28px#C9A227, text-shadow kép | Đúng chữ, màu, kích thước; CSS có hai lớp bóng | Đã kiểm tra |
+| Nội dung border2px dashed#E07B00 radius8,2 đoạn | Phần đặc tả cắt giữa câu; chép hai đoạn đọc được trong ảnh mẫu, không viết thêm bài | Đã kiểm tra phần nguồn đọc được |
+| Nhấn địa danh | Phan Thiết và Hòn Rơm in đậm đỏ theo mẫu | Đã đối chiếu |
+
+Cần1 ảnh **đồi cát Mũi Né**, gợi ý mui-ne-sand-dunes.jpg (JPG/PNG/WebP), hướng dẫn tại DuLieuNguon/ex19/BoSung/README.md. Không thay bằng sa mạc bất kỳ. Những thông tin khí hậu/địa danh là văn bản đề, không tự tuyên bố đã cập nhật địa lý thực tế. Chưa commit/push ex19; chưa xác minh yêu cầu không có trong PDF.
+
+### Ex20 —13 hiệu ứng ảnh, hoàn thiện và đã kiểm tra
+
+| Tiêu chí trang150 | Đối chiếu sản phẩm | Kết quả |
+| --- | --- | --- |
+| Khung giữa nền#1c2226 radius12, hoa hồng và Special For You nghiêng ánh kim | Ảnh local rose.jpg; chữ linear-gradient + background-clip:text | Đúng kỹ thuật, đã xem desktop/mobile |
+| Đủ13 nút đúng thứ tự, mặc định Gray grayscale(1), active#0d6efd | Gray,Xray,Invert,FlipH,FlipV,Glow,Shadow,Bold Shadow,DropShadow,Blur,Wave,Mask,Alpha; mỗi lần chỉ1 active/aria-pressed | Qua thao tác từng nút và bàn phím |
+| filter/transform và transition | CSS ngoài đổi theo class, transition .3s; FlipH/FlipV dùng scaleX(-1)/scaleY(-1), alpha dùng opacity | Qua computed style và ảnh thực tế |
+| SVG filter id=song cho Wave | feTurbulence + feDisplacementMap scale18, CSS filter:url('#song'); không chỉ có nút đổi nhãn | Đã kiểm chứng pixel thật |
+| Ảnh và đường dẫn | Sao chép rose.jpg từ nguồn local phù hợp; giữ đuôi JPG đúng định dạng, không giả thành GIF | Tải độc lập từ images của bài |
+| Cấu trúc LMS | index.html + css/style.css + images/; js/script.js ngoài phục vụ13 nút theo yêu cầu tương tác | Đúng đường dẫn tương đối |
+
+PDF không đưa thông số riêng từng hiệu ứng. Các tham số sau là **lựa chọn triển khai**, không nhận là thông số giảng viên: Gray=grayscale(1); Xray=grayscale(1) invert(1) contrast(1.25); Invert=invert(1); FlipH/FlipV lật trục tương ứng; Glow=drop-shadow vàng12px; Shadow=bóng đen8px8px blur2; Bold Shadow=hai lớp bóng đen12px12px và4px; DropShadow=bóng cyan lệch-8px10px blur6; Blur=3px; Wave=nhiễuSVG(0.012,0.065) + displacement18; Mask=clip-path ellipse; Alpha=opacity0.4. Hiệu ứng được thay thế độc lập, không cộng dồn ngoài ý muốn.
+
+Đã so sánh ảnh chụp khung với ảnh chưa hiệu ứng: đủ13 chế độ có pixel thay đổi. Riêng Wave, giữ nguyên class/nút rồi đổi scale của feDisplacementMap từ18 về0 trong phiên kiểm tra: **14638 pixel ảnh thay đổi**; sau đó trả scale18. Điều này kiểm chứng bộ lọc SVG thực sự render, không suy kết quả từ tên class. Đã xem bảng ảnh13 hiệu ứng, ảnh gợn sóng mobile và giao diện desktop. Mẫu PDF lỗi ảnh gốc; ảnh hoa hồng đang dùng đúng chủ đề, không khẳng định khớp tuyệt đối hoahong.gif gốc. Hồ sơ nguồn tại ex20/assets.md.
+
+### Kiểm tra chung, đồng bộ và giới hạn
+
+- Chrome qua Playwright tại1366×900,768×900,390×900,320×900:24 ca bố cục cho6 bài; không tràn ngang hoặc lỗi JavaScript/request. Mọi img thực có src tải được. Vùng chờ ex18/ex19 vẫn được ghi rõ là thiếu ảnh, không tính thành bài hoàn thiện.
+- Đã xem giao diện desktop/mobile của các bài hoàn thiện; xem thêm bố cục nháp và ảnh mẫu. Kiểm tra thực tế chức năng như trên, không chỉ chụp trang. Công cụ/screenshot/JSON trong C:/Windows/Temp/cse122-tools, không commit file tạm.
+- Kiểm tra syntax JS, CSS/ảnh/script/neo tương đối, mục lục và hash6 PDF trước commit. Bootstrap CSS ex30 giống bản chính thức5.3.3 đã có trong bộ sưu tập, có LICENSE MIT, không tải CDN khi chạy. Không sửa tệp bài cũ hoặc BTTH01.
+- Chỉ đưa **ex13/ex30/ex16/ex20** và hồ sơ quản lý vào commit/push. ex18/ex19 ignore riêng, giữ đầy đủ nháp local; PDF/CV/BoSung nguồn tiếp tục ngoài Git. Không công khai vùng chờ, không thực hiện nộp LMS, không nhận là đã được chấm đạt.
+- Kết quả giới hạn ở Chrome/các viewport đã nêu; không bao phủ phần đề không được cung cấp hoặc kiểm thử đa trình duyệt. ex18/ex19 cần ảnh thật trước khi xác nhận hoàn thiện.

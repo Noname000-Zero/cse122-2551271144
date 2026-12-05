@@ -19,6 +19,12 @@ Mở index.html ở thư mục gốc bằng trình duyệt để chọn bài; ho
 | ex26 | [Đăng ký CLB Lập trình Web](ex26/index.html) | Đã kiểm tra desktop/mobile, kiểm tra nhập liệu và reset; chưa gửi đăng ký thật |
 | ex14 | [6 kỳ quan thiên nhiên Việt Nam](ex14/index.html) | Đã kiểm tra 6 ảnh/nội dung/thứ tự và lưới desktop/mobile |
 | ex22 | [Chuyển đổi giao diện Sáng / Tối](ex22/index.html) | Đã kiểm tra chuyển màu và bàn phím; phạm vi đề + ảnh mẫu được Hà chốt |
+| ex13 | [Đồng hồ số điện tử](ex13/index.html) | Đã kiểm tra thời gian, rollover và interval; dùng11 GIF LED tự tạo theo Hà duyệt |
+| ex30 | [Bảng điều khiển quản trị](ex30/index.html) | Đã kiểm tra desktop/mobile, sidebar, progress và thêm bài tập demo |
+| ex18 | Bông điên điển — nháp local tại ex18/index.html | Đã có nội dung và bố cục; thiếu 1 ảnh hoa điên điển |
+| ex16 | [Danh sách việc cần làm](ex16/index.html) | Đã kiểm tra thêm, đánh dấu, xóa, bộ đếm và dữ liệu rỗng; không lưu sau tải lại |
+| ex19 | Mũi Né — nháp local tại ex19/index.html | Đã có phần đọc được từ đề/mẫu; thiếu 1 ảnh đồi cát Mũi Né |
+| ex20 | [Phòng thí nghiệm hiệu ứng ảnh](ex20/index.html) | Đã kiểm tra đủ 13 hiệu ứng, gồm SVG Wave thật; dùng ảnh hoa hồng local sẵn có |
 | BTTH01 | [Hướng dẫn](BTTH01/README.md) | Giữ nguyên |
 
 ex04–ex06 dùng ảnh mới Hà cung cấp, khác ảnh gốc trong PDF; không xác nhận khớp từng điểm ảnh của mẫu. [Báo cáo đối chiếu chi tiết](VERIFICATION.md). Các thư mục bai01–bai03 giữ nguyên. Trạng thái push kiểm tra bằng lịch sử commit trên GitHub, không đồng nghĩa nộp LMS hoặc được chấm đạt.
@@ -32,3 +38,9 @@ ex07 dùng ảnh Double Rich mới Hà cung cấp; ex08 dùng ảnh thay thế �
 Đã đọc đủ 18 trang PDF theo thứ tự ex17, ex25, ex21, ex26, ex14, ex22. Năm bài ex17, ex25, ex26, ex14, ex22 đã được kiểm tra và đồng bộ ở đợt đầu; ex21 hoàn thiện ở đợt bổ sung tài nguyên tự tạo. Xác minh trạng thái đồng bộ bằng lịch sử GitHub. ex21 sau đó đã hoàn thiện với 4 SVG tự tạo theo Hà chấp thuận; không còn chờ ảnh gốc không xác định được từ đề. Hà đã chốt ex21/ex22 theo phần đề và ảnh mẫu hiện có. Không ghi đã nộp hoặc được chấm đạt.
 
 Mở index.html ở gốc hoặc trực tiếp exNN/index.html bằng Chrome. ex25/ex26 dùng Bootstrap 5.3.3 thật được lưu kèm theo giấy phép MIT, nạp bằng đường dẫn tương đối để hoạt động khi không có mạng; không cần npm hoặc máy chủ. Ảnh ex14/ex25 tận dụng bản đã có, không khẳng định giống tuyệt đối ảnh mẫu. Xem VERIFICATION.md để đối chiếu từng yêu cầu.
+
+## Đợt ex13, ex30, ex18, ex16, ex19, ex20
+
+Đã đọc đủ16 trang của sáu PDF, gồm cả quy chuẩn nộp. ex13, ex30, ex16 và ex20 hoàn thiện, đã kiểm tra và thuộc đợt commit/push này; đối chiếu trạng thái đồng bộ bằng lịch sử GitHub. ex18/ex19 chỉ giữ local, không công khai các vùng chờ. ex13 đã được Hà duyệt tự tạo bộ11 GIF LED thay thế. Hướng dẫn tài nguyên cụ thể nằm ở DuLieuNguon/ex13/BoSung, ex18/BoSung và ex19/BoSung; không sửa đề gốc.
+
+Mở index.html gốc để chọn bài hoặc mở trực tiếp exNN/index.html. ex30 dùng Bootstrap local kèm giấy phép MIT, không cần cài đặt. Số liệu Admin là dữ liệu minh họa từ đề; thao tác thêm bài chỉ trong phiên demo. To-do dùng dữ liệu mẫu theo ảnh đề và không lưu sau tải lại vì đề không yêu cầu. Không thao tác nộp LMS.

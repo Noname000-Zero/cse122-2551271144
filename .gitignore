@@ -6,3 +6,7 @@
 !.env.example
 DuLieuNguon/**
 !DuLieuNguon/README.md
+
+# Local drafts awaiting required image assets
+/ex18/
+/ex19/

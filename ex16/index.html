@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Danh sách việc cần làm</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <article class="todo-app">
+      <header>
+        <h1>Danh sách việc cần làm</h1>
+        <p>
+          Thêm việc mới, đánh dấu hoàn thành hoặc xoá — tất cả bằng JavaScript.
+        </p>
+      </header>
+      <form class="entry-bar" novalidate>
+        <label class="sr-only" for="new-task">Tên công việc mới</label
+        ><input
+          id="new-task"
+          name="task"
+          placeholder="Hoàn thành bài tập Lập trình Web"
+          autocomplete="off"
+          aria-describedby="task-error"
+        /><button type="submit">Thêm</button>
+      </form>
+      <p id="task-error" role="alert" hidden></p>
+      <ul id="task-list" aria-label="Danh sách công việc"></ul>
+      <footer class="list-footer" aria-live="polite"></footer>
+    </article>
+    <script src="js/script.js"></script>
+  </body>
+</html>
