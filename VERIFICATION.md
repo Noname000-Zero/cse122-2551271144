@@ -217,3 +217,96 @@ Trước khi Hà bổ sung, ứng viên Flickr https://www.flickr.com/photos/211
 - Kiểm tra lại Chrome 1366×900, 768×900, 390×900, 320×900: khung desktop 860px, Grid 381.5px / 1px / 381.5px; ảnh 400×400 tải được, hiển thị đúng tỷ lệ, float:right và đúng cạnh trên/phải cột trái. Mobile chuyển một cột, không tràn ngang. Đã xem giao diện và xác minh nội dung/màu/thời hạn; không phát hiện lỗi mới cần sửa mã ex07.
 
 Chỉ sửa nội dung ex09 để thêm Orbit Academy, tối ưu một ảnh ex11 và cập nhật hồ sơ hỗ trợ/VERIFICATION. Không thay mã hay nội dung các bài khác; không sửa dữ liệu nguồn và không thao tác nộp LMS. Kết quả trình duyệt thuộc Chrome ở các viewport đã nêu; không thay cho chấm bài LMS hoặc kiểm thử đa trình duyệt.
+
+
+## Sáu bài mới: ex17, ex25, ex21, ex26, ex14, ex22 — 05/12/2026
+
+### Phạm vi, tài liệu và cách đối chiếu
+
+Đã kiểm tra repository/remote/nhánh main và trạng thái sạch trước khi tạo sản phẩm; đọc quy tắc hiện hành phiên bản 2.4 tại H:/QuyTac - NguyenBacHa/01_QUY_TAC_GOC.md và quy định trong DuLieuNguon/Chung/README.md. Thực hiện theo thứ tự Hà giao, không sửa mã các bài cũ hoặc BTTH01.
+
+Đã đọc đủ 18 trang của sáu PDF: ex17 3 trang (nội dung sách 128–129 + quy chuẩn); ex25 4 trang (185–187 + quy chuẩn); ex21 2 trang (157 + quy chuẩn); ex26 4 trang (192–194 + quy chuẩn); ex14 3 trang (104–105 + quy chuẩn); ex22 2 trang (164 + quy chuẩn). Tất cả trang được render; đã xem ảnh mẫu và đọc văn bản/trang quy chuẩn. Ưu tiên exNN/index.html, css/style.css và js/script.js hoặc images/ theo quy chuẩn cuối, thay đường dẫn baiNN.html và Anh/BaiNN cũ.
+
+PDF ex21 dừng sau mô tả banner/menu; PDF ex22 dừng giữa câu về nút gạt. Hà đã xác nhận **chốt theo phần đề và ảnh mẫu hiện có**. Không đánh dấu đã đọc các phần không xuất hiện trong tệp. ex22 đủ tài nguyên trong phạm vi này; ex21 vẫn thiếu 4 ảnh và chỉ giữ local.
+
+### Đối chiếu ex17 — hoàn thiện, đã kiểm tra
+
+| Yêu cầu PDF | Sản phẩm và phép kiểm tra | Kết quả |
+| --- | --- | --- |
+| Form 4 trường: tên ít nhất 2 ký tự, email, mật khẩu ít nhất 6, xác nhận khớp và không rỗng | JavaScript kiểm tra từng điều kiện; tên trim khoảng trắng, email dùng biểu thức chính quy, mật khẩu không tự trim | Qua thử rỗng/ngắn/sai và đúng |
+| Kiểm tra submit và input; thông báo từng trường | Mỗi input có thông báo liên kết aria-describedby; đổi mật khẩu kiểm tra lại xác nhận để tránh trạng thái đúng cũ | Qua thao tác thực tế |
+| Viền lỗi 2px #dc2626, nền #fef2f2, ✗ lý do; đúng 2px #16a34a, nền trắng, ✓ Hợp lệ | Đối chiếu CSS và màu computed khi nhập; thông báo cụ thể | Qua kiểm tra |
+| Khung 560px, viền #fed7aa, radius12, nền trắng trên #fff7ed; nút #c2410c trắng radius8 rộng100% | Đo form desktop 560px, co theo mobile; đối chiếu stylesheet và giao diện | Qua kiểm tra |
+| Cấu trúc LMS | index.html + css/style.css + js/script.js; không inline CSS/JS | Đúng |
+
+Thử email abc@, abc@domain, a@@b.vn, a b@c.vn; thử tên 1 ký tự và mật khẩu 5 ký tự, xác nhận cũ sau đổi mật khẩu; chặn gửi sai, hiển thị đúng sau sửa. Thành công chỉ thông báo dữ liệu hợp lệ trong bản thực hành; không tạo tài khoản hoặc gửi máy chủ, không lưu mật khẩu.
+
+### Đối chiếu ex25 — hoàn thiện, đã kiểm tra
+
+| Yêu cầu PDF | Sản phẩm và phép kiểm tra | Kết quả |
+| --- | --- | --- |
+| Bootstrap 5.3 thật, navbar-expand-lg/navbar-dark/bg-primary; brand CSE.TLU Travel, ms-auto, 3 liên kết | Bản 5.3.3 chính thức; đúng lớp, Trang chủ active; nút toggler điều khiển collapse bằng data-bs-* | Qua kiểm tra menu mở/đóng mobile |
+| Hero container py-4; p-4 mb-4 bg-white rounded-3 shadow-sm; h1 display-6 fw-bold và mô tả | Đúng nội dung và lớp theo phần đặc tả trang187 | Qua đối chiếu |
+| row g-4, 3 col-md-4, card h-100 shadow-sm | Đo 3 cột cùng hàng tại 1366 và 768; một cột tại390/320 | Qua kiểm tra breakpoint |
+| Hạ Long, Bản Giốc, Fansipan đúng thứ tự, mô tả và nút Xem thêm; ảnh180px cover | 3 ảnh local độc lập, tải thành công; cả ba nút mở modal chứa lại nội dung/ảnh tương ứng, đóng được | Qua kiểm tra |
+| Footer bg-dark text-white text-center py-3, © 2026 CSE.TLU - Bootstrap 5 | Đúng văn bản và lớp | Qua đối chiếu |
+| CSS ngoài, ảnh local tương đối | style.css nạp Bootstrap local; images riêng, script ngoài | Đúng |
+
+Khác biệt nguồn: ảnh mẫu trang186 có mục Tour, nút hero và footer khác đặc tả. Ưu tiên danh sách **3** mục, hero và footer nêu rõ ở trang187; không tự thêm tour hoặc thông tin liên hệ. Liên hệ là neo tới footer, không giả có dữ liệu liên hệ/đặt tour. Hộp Xem thêm chỉ trình bày lại dữ liệu đề, không thêm bài viết du lịch.
+
+### Đối chiếu ex21 — bản nháp local, chưa hoàn thành
+
+| Yêu cầu hiện có | Sản phẩm và phép kiểm tra | Trạng thái |
+| --- | --- | --- |
+| Bốn vùng CSS Grid Areas banner/menu/main/qc, banner toàn hàng | grid-template-areas: "banner banner banner" "menu main qc"; menu200px; không dùng frameset/frame | Đã kiểm tra layout |
+| Banner #c62828, logo và nền ảnh; menu đỏ đậm, 4 liên kết | Có nền màu và menu/neo tới bốn mục; chưa có logo/ảnh nền | Thiếu 2 ảnh |
+| Hai ảnh quảng cáo Qcao01.gif/Qcao02.gif | Hai vùng chờ có nhãn rõ, không gắn URL ảnh lỗi hoặc báo đã đủ | Thiếu 2 ảnh |
+| Nội dung chính theo phần nhìn được của mẫu | Tiêu đề HTML, dải phụ và khung chào mừng; chuyên mục chưa có nội dung ghi thông báo ngắn | Đúng phạm vi Hà chốt, chưa tự viết bài học |
+| Desktop/mobile và đường dẫn | Đã thử bố cục4 kích thước, neo đúng id; mobile chuyển một cột, không tràn ngang | Chỉ xác minh phần đã có |
+
+Cần đúng **4 tệp** tại H:/HocTap/NhiemVuHeThong/Cac_Bai_Tap/cse122-2551271144/DuLieuNguon/ex21/BoSung: logo (LogoTT.gif), nền banner (Nen_banner.jpg), quảng cáo thứ nhất (Qcao01.gif), quảng cáo thứ hai (Qcao02.gif). README tại đó ghi nội dung, tên đề nghị và định dạng. Không tìm thấy ảnh gốc phù hợp trong nguồn local đã kiểm kê; mẫu PDF chứa vùng ảnh lỗi. ex21/ được ignore riêng, không đưa bản nháp/vùng chờ lên GitHub.
+
+### Đối chiếu ex26 — hoàn thiện, đã kiểm tra
+
+| Yêu cầu PDF | Sản phẩm và phép kiểm tra | Kết quả |
+| --- | --- | --- |
+| Bootstrap card giữa trang max720, header xanh lá trắng fw-bold fs-5 | Đúng lớp, tiêu đề và đo720px desktop | Qua kiểm tra |
+| form.row.g-3, hai hàng col-md-6 tên/mã SV rồi email/lớp | Đúng vị trí, label-for-id; email type=email; placeholder Nguyễn Văn A, 2251172001, sv@tlu.edu.vn | Qua đối chiếu |
+| Select đúng4 lớp và3 radio inline | 64KTPM1,64KTPM2,64CNTT1,64HTTT1; HTML5 / CSS3 mặc định, JavaScript, Bootstrap5 | Qua thao tác lựa chọn |
+| Textarea3 dòng, mục tiêu; checkbox cam kết; reset/submit căn phải | Đúng nội dung, rows=3, type và Bootstrap classes | Qua kiểm tra/reset |
+| Kiểm tra bắt buộc, alert-success xác nhận | Tên/mã SV/email/lớp/cam kết bắt buộc; tên/mã toàn khoảng trắng bị chặn; mục tiêu tùy chọn; thông báo textContent chứa lựa chọn thật | Qua ca sai/đúng |
+| CSS/JS ngoài theo LMS | index.html, css/style.css, js/script.js; Bootstrap CSS local kèm MIT | Đúng |
+
+Ảnh mẫu trang193 có thêm điện thoại/trình độ, lớp khác và thương hiệu khác. Bám đặc tả trang192/194 thay vì sao chép các trường mâu thuẫn trong mẫu. Không tự thêm ràng buộc số chữ số mã SV. Nhập lại xóa dữ liệu/trạng thái lỗi và trả radio/select về mặc định; sửa dữ liệu sau thành công ẩn thông báo cũ. Thông báo ghi rõ chưa gửi đăng ký tới máy chủ.
+
+### Đối chiếu ex14 — hoàn thiện, đã kiểm tra
+
+| Yêu cầu PDF | Sản phẩm và phép kiểm tra | Kết quả |
+| --- | --- | --- |
+| 6 kỳ quan, đủ mô tả và thứ tự 1–6 | Mảng đối tượng JS kết xuất6 article: Hạ Long, Sơn Đoòng, Bản Giốc, Fansipan, ĐBSCL, Phong Nha | Qua đối chiếu văn bản/ảnh |
+| Header #2e7d32, chữ #ffeb3b giữa, padding18 | Đúng CSS và giao diện | Qua kiểm tra |
+| Dẫn nhập nghiêng #1b5e20, viền dưới #e0e6df, padding14px24px | Đúng CSS/nội dung mẫu | Qua kiểm tra |
+| Grid3 cột ×2 hàng, gap18, padding20px24px | Đúng desktop; bổ sung2/1 cột ở màn hình hẹp | Qua đo và xem giao diện |
+| Article border1px #e0e6df radius8; ảnh150px cover border-bottom3px #2e7d32 | Đủ6 ảnh thật tải local, đo đúng150px | Qua kiểm tra |
+| Cấu trúc LMS và tài nguyên độc lập | index.html + css/style.css + js/script.js + images riêng; không phụ thuộc ex11 khi chạy | Đúng |
+
+Ảnh ex14 và ex25 tận dụng bộ ảnh đã có, giữ nguyên nguồn và bản sản phẩm bài cũ; không khẳng định trùng tuyệt đối ảnh mẫu PDF. Ghi công ảnh Phong Nha của Tonguc Ozluk / Commons / CC BY-SA4.0 ở giao diện và ex14/assets.md. Mô tả địa danh/độ cao giữ văn bản đề, không tự sửa thành dữ liệu mới chưa được giao.
+
+### Đối chiếu ex22 — hoàn thiện theo phạm vi Hà chốt, đã kiểm tra
+
+| Yêu cầu hiện có | Sản phẩm và phép kiểm tra | Kết quả |
+| --- | --- | --- |
+| 5 biến :root chế độ sáng | --nen #ffffff, --chu #0f172a, --the #f1f5f9, --vien #e2e8f0, --nhan #2563eb | Khớp đề |
+| body.toi ghi đè chế độ tối | #0f172a, #e2e8f0, #1e293b, #334155, #60a5fa tương ứng | Khớp đề, đo màu sau chuyển |
+| Tiêu đề trái, nút gạt phải64×32, chấm trắng trượt | Nút button role=switch aria-checked, con trỏ trắng24px, di chuyển32px | Qua kích thước/click/Space/Enter |
+| JS bật tắt class, chuyển màu mượt và nội dung mẫu | Ba khối nội dung, trạng thái sáng/tối đồng bộ; transition .3s, tôn trọng reduced-motion | Qua kiểm tra hai chế độ |
+| Cấu trúc LMS, không ảnh ngoài | index.html + css/style.css + js/script.js | Đúng |
+
+Không thêm yêu cầu lưu chế độ hoặc suy đoán phần mô tả thiếu. Phạm vi nghiệm thu chỉ gồm phần đề/ảnh mẫu hiện có theo xác nhận của Hà.
+
+### Bằng chứng kiểm tra và giới hạn chung
+
+- Chrome thật qua Playwright ở 1366×900,768×900,390×900,320×900: **24 ca bố cục** cho sáu bài, không tràn ngang hoặc pageerror; mọi img có src trong sản phẩm đều tải được. Đã xem ảnh chụp desktop/mobile, gồm trạng thái tối ex22. ex21 chưa có ảnh thật vẫn là nháp, không tính thành bài hoàn thiện.
+- Đã thử các tương tác mô tả trên, không chỉ chụp trang. Không dùng thư viện giả Bootstrap. ex25/ex26 dùng Bootstrap5.3.3 phân phối chính thức và giữ LICENSE MIT; nguồn/phiên bản ghi trong dependencies.md. Mục tiêu chương nêu CDN, nhưng theo yêu cầu Hà dùng đường dẫn tương đối và có đủ mã local, thư viện được lưu cùng bài; style.css import CSS cùng thư mục, JS dùng tệp local. Đây là lựa chọn triển khai có chủ đích.
+- Kiểm tra JavaScript syntax, tài nguyên/neo tương đối, hash sáu PDF nguồn và bản sao ảnh trước commit; không đưa node_modules, công cụ tạm, PDF đề, CV hoặc BoSung nguồn vào Git. Công cụ kiểm tra/screenshot đặt tại C:/Windows/Temp/cse122-tools, không trộn vào sản phẩm.
+- Năm bài hoàn thiện trong đợt này: **ex17,ex25,ex26,ex14,ex22**. Chỉ commit/push năm sản phẩm này và tài liệu quản lý; ex21 giữ local. Không sửa sản phẩm cũ, không thao tác LMS, không báo đã được chấm đạt. Kết quả kiểm tra giới hạn ở Chrome và các viewport nêu trên, chưa kiểm thử đa trình duyệt.

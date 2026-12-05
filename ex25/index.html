@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CSE.TLU Travel</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <nav
+      class="navbar navbar-expand-lg navbar-dark bg-primary"
+      aria-label="Điều hướng chính"
+      id="top"
+    >
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#top">CSE.TLU Travel</a
+        ><button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#travel-nav"
+          aria-controls="travel-nav"
+          aria-expanded="false"
+          aria-label="Mở hoặc đóng menu"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="travel-nav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#top"
+                >Trang chủ</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#destinations">Điểm đến</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact">Liên hệ</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <main class="container py-4">
+      <section class="p-4 mb-4 bg-white rounded-3 shadow-sm">
+        <h1 class="display-6 fw-bold">Khám phá Việt Nam</h1>
+        <p class="text-muted mb-0">
+          Giao diện sử dụng Bootstrap Navbar và Grid 12 cột
+        </p>
+      </section>
+      <div class="row g-4" id="destinations">
+        <div class="col-md-4">
+          <article class="card h-100 shadow-sm">
+            <img
+              class="card-img-top"
+              src="images/1-vinh-ha-long.jpg"
+              alt="Vịnh Hạ Long"
+            />
+            <div class="card-body">
+              <h5 class="card-title">Vịnh Hạ Long</h5>
+              <p class="card-text text-muted">
+                Kỳ quan thiên nhiên thế giới với hàng nghìn đảo đá vôi.
+              </p>
+              <button
+                class="btn btn-outline-primary btn-sm"
+                type="button"
+                data-destination="0"
+                data-bs-toggle="modal"
+                data-bs-target="#destination-detail"
+              >
+                Xem thêm
+              </button>
+            </div>
+          </article>
+        </div>
+        <div class="col-md-4">
+          <article class="card h-100 shadow-sm">
+            <img
+              class="card-img-top"
+              src="images/3-thac-ban-gioc.jpg"
+              alt="Thác Bản Giốc"
+            />
+            <div class="card-body">
+              <h5 class="card-title">Thác Bản Giốc</h5>
+              <p class="card-text text-muted">
+                Thác nước hùng vĩ bậc nhất vùng biên giới phía Bắc.
+              </p>
+              <button
+                class="btn btn-outline-primary btn-sm"
+                type="button"
+                data-destination="1"
+                data-bs-toggle="modal"
+                data-bs-target="#destination-detail"
+              >
+                Xem thêm
+              </button>
+            </div>
+          </article>
+        </div>
+        <div class="col-md-4">
+          <article class="card h-100 shadow-sm">
+            <img
+              class="card-img-top"
+              src="images/4-fansipan.jpg"
+              alt="Đỉnh Fansipan"
+            />
+            <div class="card-body">
+              <h5 class="card-title">Đỉnh Fansipan</h5>
+              <p class="card-text text-muted">
+                Nóc nhà Đông Dương giữa biển mây Tây Bắc.
+              </p>
+              <button
+                class="btn btn-outline-primary btn-sm"
+                type="button"
+                data-destination="2"
+                data-bs-toggle="modal"
+                data-bs-target="#destination-detail"
+              >
+                Xem thêm
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </main>
+    <footer id="contact" class="bg-dark text-white text-center py-3">
+      © 2026 CSE.TLU - Bootstrap 5
+    </footer>
+    <div
+      class="modal fade"
+      id="destination-detail"
+      tabindex="-1"
+      aria-labelledby="detail-title"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h2 class="modal-title fs-5" id="detail-title"></h2>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Đóng"
+            ></button>
+          </div>
+          <div class="modal-body">
+            <img id="detail-image" class="img-fluid rounded mb-3" alt="" />
+            <p id="detail-description" class="mb-0"></p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>

@@ -13,6 +13,12 @@ Mở index.html ở thư mục gốc bằng trình duyệt để chọn bài; ho
 | ex09 | [CV Online](ex09/index.html) | Hà đã duyệt công khai; đã kiểm tra lần cuối; đã push |
 | ex10 | [Biểu mẫu liên hệ](ex10/index.html) | Đã kiểm tra và push; gửi là demo, không gửi email thật |
 | ex11 | [Thư viện ảnh Việt Nam](ex11/index.html) | Đã kiểm tra đủ 6 ảnh đúng thứ tự; thuộc đợt đồng bộ hiện tại |
+| ex17 | [Kiểm tra dữ liệu biểu mẫu bằng JavaScript](ex17/index.html) | Đã kiểm tra desktop/mobile và tương tác; bản mô phỏng, không tạo tài khoản thật |
+| ex25 | [Trang du lịch với Navbar & Grid](ex25/index.html) | Đã kiểm tra desktop/mobile, 3 ảnh local, menu và hộp chi tiết |
+| ex21 | Cổng thông tin 4 vùng — bản nháp local tại ex21/index.html | Chưa hoàn thành: thiếu logo, nền banner và 2 ảnh quảng cáo; không đưa bản nháp lên GitHub |
+| ex26 | [Đăng ký CLB Lập trình Web](ex26/index.html) | Đã kiểm tra desktop/mobile, kiểm tra nhập liệu và reset; chưa gửi đăng ký thật |
+| ex14 | [6 kỳ quan thiên nhiên Việt Nam](ex14/index.html) | Đã kiểm tra 6 ảnh/nội dung/thứ tự và lưới desktop/mobile |
+| ex22 | [Chuyển đổi giao diện Sáng / Tối](ex22/index.html) | Đã kiểm tra chuyển màu và bàn phím; phạm vi đề + ảnh mẫu được Hà chốt |
 | BTTH01 | [Hướng dẫn](BTTH01/README.md) | Giữ nguyên |
 
 ex04–ex06 dùng ảnh mới Hà cung cấp, khác ảnh gốc trong PDF; không xác nhận khớp từng điểm ảnh của mẫu. [Báo cáo đối chiếu chi tiết](VERIFICATION.md). Các thư mục bai01–bai03 giữ nguyên. Trạng thái push kiểm tra bằng lịch sử commit trên GitHub, không đồng nghĩa nộp LMS hoặc được chấm đạt.
@@ -20,3 +26,9 @@ ex04–ex06 dùng ảnh mới Hà cung cấp, khác ảnh gốc trong PDF; khôn
 [Tài liệu đầu vào](DuLieuNguon/README.md) và CV gốc chỉ lưu local; ex09 đã được Hà duyệt công khai; chỉ các tệp sản phẩm được đưa vào Git.
 
 ex07 dùng ảnh Double Rich mới Hà cung cấp; ex08 dùng ảnh thay thế đúng chủ đề theo Hà cho phép. Không khẳng định ảnh trùng tuyệt đối mẫu. [Nguồn ảnh ex07](ex07/assets.md) · [Nguồn/tác giả/giấy phép ảnh ex08](ex08/assets.md). Du lịch ở ex08 chỉ là thông báo ngắn theo quyết định của Hà.
+
+## Đợt sáu bài ngày 05/12/2026
+
+Đã đọc đủ 18 trang PDF theo thứ tự ex17, ex25, ex21, ex26, ex14, ex22. Năm bài có liên kết ở trên đã kiểm tra và nằm trong đợt commit/push này; xác minh trạng thái đồng bộ bằng lịch sử GitHub. ex21 chỉ giữ local và chờ 4 ảnh tại DuLieuNguon/ex21/BoSung. Hà đã chốt ex21/ex22 theo phần đề và ảnh mẫu hiện có. Không ghi đã nộp hoặc được chấm đạt.
+
+Mở index.html ở gốc hoặc trực tiếp exNN/index.html bằng Chrome. ex25/ex26 dùng Bootstrap 5.3.3 thật được lưu kèm theo giấy phép MIT, nạp bằng đường dẫn tương đối để hoạt động khi không có mạng; không cần npm hoặc máy chủ. Ảnh ex14/ex25 tận dụng bản đã có, không khẳng định giống tuyệt đối ảnh mẫu. Xem VERIFICATION.md để đối chiếu từng yêu cầu.

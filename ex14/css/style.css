@@ -1,0 +1,84 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  padding: 28px 16px;
+  background: #eef2ef;
+  color: #222;
+  font:
+    15px/1.5 Arial,
+    sans-serif;
+}
+.page {
+  max-width: 1000px;
+  margin: auto;
+  background: #fff;
+}
+header {
+  background: #2e7d32;
+  color: #ffeb3b;
+  text-align: center;
+  padding: 18px;
+}
+h1 {
+  font-size: 26px;
+  margin: 0;
+}
+.intro {
+  color: #1b5e20;
+  font-style: italic;
+  padding: 14px 24px;
+  margin: 0;
+  border-bottom: 1px solid #e0e6df;
+}
+.wonder-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  padding: 20px 24px;
+}
+.wonder-card {
+  min-width: 0;
+  border: 1px solid #e0e6df;
+  border-radius: 8px;
+  overflow: hidden;
+}
+.wonder-card img {
+  display: block;
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-bottom: 3px solid #2e7d32;
+}
+.wonder-card h2 {
+  font-size: 17px;
+  color: #1b5e20;
+  margin: 12px 14px 6px;
+}
+.wonder-card p {
+  font-size: 14px;
+  margin: 0 14px 14px;
+}
+.credits {
+  padding: 0 24px 18px;
+  font-size: 12px;
+  color: #546756;
+}
+.credits a {
+  color: #1b5e20;
+}
+@media (max-width: 760px) {
+  .wonder-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 500px) {
+  .wonder-grid {
+    grid-template-columns: 1fr;
+    padding: 18px;
+  }
+  h1 {
+    font-size: 23px;
+  }
+}

@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Đăng ký Câu lạc bộ Lập trình Web</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <main class="container py-5">
+      <article class="card club-card mx-auto shadow-sm">
+        <header class="card-header bg-success text-white fw-bold fs-5">
+          Đăng ký Câu lạc bộ Lập trình Web
+        </header>
+        <div class="card-body p-4">
+          <form class="row g-3" novalidate>
+            <div class="col-md-6">
+              <label class="form-label fw-semibold" for="full-name"
+                >Họ và tên</label
+              ><input
+                class="form-control"
+                id="full-name"
+                name="full-name"
+                placeholder="Nguyễn Văn A"
+                autocomplete="name"
+                required
+              />
+              <div class="invalid-feedback">Vui lòng nhập họ và tên.</div>
+            </div>
+            <div class="col-md-6">
+              <label class="form-label fw-semibold" for="student-id"
+                >Mã sinh viên</label
+              ><input
+                class="form-control"
+                id="student-id"
+                name="student-id"
+                placeholder="2251172001"
+                required
+              />
+              <div class="invalid-feedback">Vui lòng nhập mã sinh viên.</div>
+            </div>
+            <div class="col-md-6">
+              <label class="form-label fw-semibold" for="email">Email</label
+              ><input
+                class="form-control"
+                id="email"
+                name="email"
+                type="email"
+                placeholder="sv@tlu.edu.vn"
+                autocomplete="email"
+                required
+              />
+              <div class="invalid-feedback">Vui lòng nhập email hợp lệ.</div>
+            </div>
+            <div class="col-md-6">
+              <label class="form-label fw-semibold" for="class-name">Lớp</label
+              ><select
+                class="form-select"
+                id="class-name"
+                name="class-name"
+                required
+              >
+                <option>64KTPM1</option>
+                <option>64KTPM2</option>
+                <option>64CNTT1</option>
+                <option>64HTTT1</option>
+              </select>
+            </div>
+            <fieldset class="col-12">
+              <legend class="form-label fw-semibold fs-6">
+                Kỹ năng yêu thích
+              </legend>
+              <div class="form-check form-check-inline">
+                <input
+                  class="form-check-input"
+                  type="radio"
+                  name="skill"
+                  id="skill-0"
+                  value="HTML5 / CSS3"
+                  checked
+                /><label class="form-check-label" for="skill-0"
+                  >HTML5 / CSS3</label
+                >
+              </div>
+              <div class="form-check form-check-inline">
+                <input
+                  class="form-check-input"
+                  type="radio"
+                  name="skill"
+                  id="skill-1"
+                  value="JavaScript"
+                /><label class="form-check-label" for="skill-1"
+                  >JavaScript</label
+                >
+              </div>
+              <div class="form-check form-check-inline">
+                <input
+                  class="form-check-input"
+                  type="radio"
+                  name="skill"
+                  id="skill-2"
+                  value="Bootstrap 5"
+                /><label class="form-check-label" for="skill-2"
+                  >Bootstrap 5</label
+                >
+              </div>
+            </fieldset>
+            <div class="col-12">
+              <label class="form-label fw-semibold" for="goal"
+                >Mục tiêu tham gia</label
+              ><textarea
+                class="form-control"
+                id="goal"
+                name="goal"
+                rows="3"
+                placeholder="Giới thiệu ngắn gọn về bản thân..."
+              ></textarea>
+            </div>
+            <div class="col-12">
+              <div class="form-check">
+                <input
+                  class="form-check-input"
+                  id="commitment"
+                  name="commitment"
+                  type="checkbox"
+                  required
+                /><label class="form-check-label" for="commitment"
+                  >Tôi cam kết tham gia đầy đủ các buổi sinh hoạt CLB</label
+                >
+                <div class="invalid-feedback">
+                  Cần xác nhận cam kết trước khi đăng ký.
+                </div>
+              </div>
+            </div>
+            <div class="col-12 text-end">
+              <button class="btn btn-secondary" type="reset">Nhập lại</button>
+              <button class="btn btn-success" type="submit">
+                Đăng ký ngay
+              </button>
+            </div>
+            <div class="col-12">
+              <div
+                id="registration-result"
+                class="alert alert-success mb-0"
+                role="status"
+                hidden
+              ></div>
+            </div>
+          </form>
+        </div>
+      </article>
+    </main>
+    <script src="js/script.js"></script>
+  </body>
+</html>

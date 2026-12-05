@@ -22,3 +22,16 @@ Chung/: quy định dùng chung. exNN/: đề, mẫu, phản hồi; BoSung/ bên
 - ex08: tự tải 8 ảnh ứng viên từ Commons vào BoSung, mở kiểm tra và chọn 7; ứng viên thiếu nhi mờ không dùng vẫn giữ trong nguồn. Danh sách URL/tác giả/giấy phép: ex08/BoSung/sources.md và assets.json. Sao chép đúng 7 ảnh nguyên byte sang sản phẩm, không hotlink.
 - Du lịch theo Hà chốt: neo hoạt động, chỉ thông báo ngắn chưa có nội dung trong đề; không cần thêm dữ liệu và không tính vào 7 bài.
 - Nguồn/ZIP, các PDF, CV, ghi chú riêng trong BoSung vẫn ngoài Git; riêng README quản lý này được quản lý phiên bản.
+
+## Kiểm kê sáu đề mới ngày 05/12/2026
+
+Đã đọc toàn bộ văn bản, render các trang và đối chiếu ảnh mẫu của ex17 (3 trang), ex25 (4), ex21 (2), ex26 (4), ex14 (3), ex22 (2): tổng 18 trang, gồm cả quy chuẩn cuối. Đề gốc giữ nguyên và ngoài Git.
+
+- ex17: không cần ảnh hoặc dữ liệu ngoài.
+- ex25: dùng 3 ảnh Hạ Long, Bản Giốc, Fansipan đã có; bản sao độc lập trong ex25/images. Không cần bổ sung tài nguyên bắt buộc.
+- ex21: BoSung/README.md liệt kê 4 ảnh còn thiếu: logo, nền banner, quảng cáo 1 và quảng cáo 2. Bản nháp local; chưa hoàn thành.
+- ex26: không cần ảnh; dữ liệu ví dụ đúng placeholder trong đề, không phải hồ sơ cá nhân.
+- ex14: dùng 6 ảnh hiện có trong bộ sưu tập, bản sao độc lập trong ex14/images; nguồn/giấy phép tại ex14/assets.md.
+- ex22: không dùng ảnh. BoSung/README.md xác nhận không thiếu tài nguyên.
+
+PDF ex21 chỉ có mô tả đầu và PDF ex22 dừng giữa câu trước trang quy chuẩn. Hà đã xác nhận chốt cả hai theo phần đề và ảnh mẫu hiện có; không yêu cầu cung cấp tiếp để chặn công việc. Bốn ảnh ex21 vẫn cần bổ sung. Không tự khẳng định đã đọc phần đề không có trong tệp.

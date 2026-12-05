@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Đăng ký tài khoản</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <main>
+      <form class="register-form" novalidate>
+        <h1>Đăng ký tài khoản</h1>
+        <p class="lead">Dữ liệu được kiểm tra bằng JavaScript trước khi gửi.</p>
+        <div class="field">
+          <label for="full-name">Họ và tên</label
+          ><input
+            id="full-name"
+            name="full-name"
+            type="text"
+            autocomplete="name"
+            aria-describedby="full-name-message"
+            required
+          />
+          <div class="tb" id="full-name-message" aria-live="polite"></div>
+        </div>
+        <div class="field">
+          <label for="email">Email</label
+          ><input
+            id="email"
+            name="email"
+            type="email"
+            autocomplete="email"
+            aria-describedby="email-message"
+            required
+          />
+          <div class="tb" id="email-message" aria-live="polite"></div>
+        </div>
+        <div class="field">
+          <label for="password">Mật khẩu</label
+          ><input
+            id="password"
+            name="password"
+            type="password"
+            autocomplete="new-password"
+            aria-describedby="password-message"
+            required
+          />
+          <div class="tb" id="password-message" aria-live="polite"></div>
+        </div>
+        <div class="field">
+          <label for="confirmation">Xác nhận mật khẩu</label
+          ><input
+            id="confirmation"
+            name="confirmation"
+            type="password"
+            autocomplete="new-password"
+            aria-describedby="confirmation-message"
+            required
+          />
+          <div class="tb" id="confirmation-message" aria-live="polite"></div>
+        </div>
+        <button type="submit">Đăng ký</button>
+        <p id="form-status" role="status" hidden></p>
+      </form>
+    </main>
+    <script src="js/script.js"></script>
+  </body>
+</html>

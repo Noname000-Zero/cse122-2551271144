@@ -1,0 +1,113 @@
+:root {
+  --nen: #ffffff;
+  --chu: #0f172a;
+  --the: #f1f5f9;
+  --vien: #e2e8f0;
+  --nhan: #2563eb;
+}
+body.toi {
+  --nen: #0f172a;
+  --chu: #e2e8f0;
+  --the: #1e293b;
+  --vien: #334155;
+  --nhan: #60a5fa;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  padding: 32px 20px;
+  background: var(--nen);
+  color: var(--chu);
+  font:
+    16px/1.5 Arial,
+    sans-serif;
+  transition:
+    background-color 0.3s,
+    color 0.3s;
+}
+main {
+  max-width: 900px;
+  margin: auto;
+}
+.top-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+h1 {
+  margin: 0;
+  font-size: 26px;
+}
+.theme-switch {
+  width: 64px;
+  height: 32px;
+  min-width: 64px;
+  border: 0;
+  border-radius: 999px;
+  padding: 4px;
+  background: #94a3b8;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+.theme-switch span {
+  display: block;
+  width: 24px;
+  height: 24px;
+  background: #fff;
+  border-radius: 50%;
+  transition: transform 0.3s;
+}
+.toi .theme-switch {
+  background: var(--nhan);
+}
+.toi .theme-switch span {
+  transform: translateX(32px);
+}
+.theme-switch:focus-visible {
+  outline: 3px solid var(--nhan);
+  outline-offset: 4px;
+}
+.panel {
+  background: var(--the);
+  border: 1px solid var(--vien);
+  border-radius: 10px;
+  padding: 18px 20px;
+  margin-bottom: 14px;
+  transition:
+    background-color 0.3s,
+    border-color 0.3s;
+}
+.panel h2 {
+  font-size: 18px;
+  color: var(--nhan);
+  margin: 0 0 8px;
+  transition: color 0.3s;
+}
+.panel p {
+  margin: 0;
+  font-size: 14px;
+}
+.theme-status {
+  font-size: 13px;
+}
+@media (max-width: 420px) {
+  body {
+    padding: 24px 16px;
+  }
+  h1 {
+    font-size: 22px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  body,
+  .panel,
+  .panel h2,
+  .theme-switch,
+  .theme-switch span {
+    transition: none;
+  }
+}
