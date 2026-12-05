@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Danh lam thắng cảnh</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <main class="container py-4">
+      <h1 class="h3 text-center text-danger mb-4">Danh lam thắng cảnh</h1>
+      <div class="row g-4">
+        <div class="col-sm-6 col-lg-4">
+          <article class="card h-100 shadow-sm">
+            <img
+              class="card-img-top"
+              src="images/2-son-doong.jpg"
+              alt="Hang Sơn Đoòng"
+            />
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Hang Sơn Đoòng</h5>
+              <p class="card-text text-muted">
+                Hang động tự nhiên lớn nhất thế giới tại Quảng Bình.
+              </p>
+              <button
+                class="btn btn-danger mt-auto"
+                type="button"
+                data-bs-toggle="modal"
+                data-bs-target="#md"
+              >
+                Chi tiết
+              </button>
+            </div>
+          </article>
+        </div>
+        <div class="col-sm-6 col-lg-4">
+          <article class="card h-100 shadow-sm">
+            <img
+              class="card-img-top"
+              src="images/5-mekong.jpg"
+              alt="Đồng bằng sông Cửu Long"
+            />
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Đồng bằng sông Cửu Long</h5>
+              <p class="card-text text-muted">
+                Chợ nổi, miệt vườn trái cây và văn hóa sông nước miền Tây.
+              </p>
+              <button
+                class="btn btn-danger mt-auto"
+                type="button"
+                data-bs-toggle="modal"
+                data-bs-target="#md"
+              >
+                Chi tiết
+              </button>
+            </div>
+          </article>
+        </div>
+        <div class="col-sm-6 col-lg-4">
+          <article class="card h-100 shadow-sm">
+            <img
+              class="card-img-top"
+              src="images/6-phong-nha.jpg"
+              alt="Động Phong Nha"
+            />
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Động Phong Nha</h5>
+              <p class="card-text text-muted">
+                Hệ thống thạch nhũ kỳ ảo bên dòng sông Son xanh biếc.
+              </p>
+              <button
+                class="btn btn-danger mt-auto"
+                type="button"
+                data-bs-toggle="modal"
+                data-bs-target="#md"
+              >
+                Chi tiết
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+      <section class="accordion mt-4" id="ac" aria-label="Câu hỏi thường gặp">
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button
+              class="accordion-button"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#answer-0"
+              aria-expanded="true"
+              aria-controls="answer-0"
+            >
+              Kinh nghiệm du lịch
+            </button>
+          </h2>
+          <div
+            id="answer-0"
+            class="accordion-collapse collapse show"
+            data-bs-parent="#ac"
+          >
+            <div class="accordion-body">
+              Nên đặt vé trước 2 tuần và chuẩn bị trang phục phù hợp theo mùa.
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button
+              class="accordion-button collapsed"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#answer-1"
+              aria-expanded="false"
+              aria-controls="answer-1"
+            >
+              Chi phí dự kiến
+            </button>
+          </h2>
+          <div
+            id="answer-1"
+            class="accordion-collapse collapse"
+            data-bs-parent="#ac"
+          >
+            <div class="accordion-body">
+              Chi phí trung bình từ 2.500.000đ đến 5.500.000đ/người.
+            </div>
+          </div>
+        </div>
+      </section>
+      <footer class="small text-muted mt-4">
+        Ảnh Phong Nha:
+        <a href="https://commons.wikimedia.org/wiki/File:Phong_nha_cave.jpg"
+          >Tonguc Ozluk / Wikimedia Commons</a
+        >,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/"
+          >CC BY-SA 4.0</a
+        >. Nội dung và giá trong bài là minh họa theo đề.
+      </footer>
+    </main>
+    <div
+      class="modal fade"
+      id="md"
+      tabindex="-1"
+      aria-labelledby="modal-title"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="modal-title"></h5>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Đóng"
+            ></button>
+          </div>
+          <div class="modal-body">
+            <img id="modal-image" alt="" />
+            <p id="modal-description" class="mt-3 mb-0"></p>
+          </div>
+          <div class="modal-footer">
+            <button
+              type="button"
+              class="btn btn-secondary"
+              data-bs-dismiss="modal"
+            >
+              Đóng
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>

@@ -500,3 +500,117 @@ Chỉ sao chép nguyên byte thành tên tiếng Anh, không đổi đuôi giả
 - Chỉ commit/push ex18,ex19 và hồ sơ quản lý liên quan. Không sửa mã bài khác, không đưa PDF/CV/BoSung gốc lên Git. Hai ảnh ban đầu vẫn giữ local tại đúng chỗ Hà đặt. Không thao tác nộp LMS.
 
 Giới hạn: ảnh do Hà cung cấp, không xác nhận trùng tuyệt đối ảnh mẫu lỗi tải; ex19 vẫn thiếu phần mô tả không có trong PDF, chỉ đối chiếu được nội dung hiện có và ảnh mẫu. Chưa kiểm thử đa trình duyệt hoặc được LMS chấm. Công cụ và kết quả kiểm tra tại C:/Windows/Temp/cse122-tools/final-ex18-ex19-tests.json; không commit file tạm.
+
+
+## Ex24, ex27, ex28, ex29, ex12, ex15 — 05/12/2026
+
+**Cả sáu bài đã hoàn thiện và qua kiểm tra trong phạm vi đề và quyết định Hà xác nhận.** Không còn tài nguyên bắt buộc đang thiếu hoặc vùng chờ. Mã sản phẩm cũ, gồm ex20 và BTTH01, giữ nguyên.
+
+### Tài liệu, phạm vi đã chốt và nguyên vẹn nguồn
+
+- Bắt đầu từ main sạch, đúng remote Noname000-Zero/cse122-2551271144. Đọc lại quy tắc cá nhân2.4 và quy định chung. Không có sản phẩm sáu bài trước khi triển khai; thực hiện đúng thứ tự ex24→ex27→ex28→ex29→ex12→ex15.
+- Đọc đủ16 trang: ex24 2 trang(sách177+LMS), ex27 3(199–200+LMS), ex28 3(206–207+LMS), ex29 3(212–213+LMS), ex12 3(92–93+LMS), ex15 2(111+LMS). Đã trích xuất văn bản, render mọi trang và mở xem mẫu. Trang cuối quy định exNN/index.html, css/style.css và js/script.js/images tương ứng, thay tên/đường dẫn cũ.
+- Những phần mẹo/còn sót của bài trước trên đầu ex27/ex28/ex29 không được biến thành yêu cầu mới của bài tiếp theo.
+- Hà đã duyệt ba quyết định: **ex29 đúng5 sinh viên, chia3 trang2/2/1**; **ex12 tự tạo GIF nền nhẹ**; **ex28 chỉ dùng phần Chi phí đọc đầy đủ được “Trọn gói4.900.000đ/người”**, không thêm khoản bao gồm bị cắt. README nguồn trong BoSung đã cập nhật các quyết định, không tiếp tục báo chờ tài nguyên.
+- Sáu PDF có SHA-256 trước/sau khớp; không sửa đề, ảnh hoặc mã bài cũ. Bootstrap5.3.3 CSS/bundle chính thức và các ảnh được sao chép nguyên byte thành bản độc lập trong từng bài, giữ LICENSE MIT và ghi công ảnh Commons; không hotlink hoặc gọi tài nguyên qua DuLieuNguon.
+
+### Ex24 — ba gói Pricing Table
+
+| Yêu cầu/nguồn | Kết quả đối chiếu |
+| --- | --- |
+| Bảng giá khoá học, Grid repeat(3,1fr) | Ba thẻ Starter/Pro/Team theo thứ tự; đo3 cột desktop,1 cột mobile |
+| Starter CƠ BẢN,0đ,12 bài HTML/CSS,Video hướng dẫn,Hỗ trợ qua email,Bắt đầu | Đủ văn bản/giá/nút theo mô tả trang177 |
+| Pro PHỔ BIẾN NHẤT,499k/tháng,30 bài HTML/CSS/JS,Bootstrap5,Chấm bài+phản hồi,Hỗ trợ1-1,Đăng ký ngay | Đúng nội dung/nút tím chàm trắng |
+| Gói3 không nằm trong phần mô tả còn lại | Đọc từ mẫu: Team,NÂNG CAO,1.2tr/tháng,Mọi quyền lợi gói Pro,Dự án nhóm,Mentor riêng,Liên hệ; không tự dựng gói |
+| Gói giữa viền2px solid#4f46e5,translateY(-10px),shadow rgba(79,70,229,.22) | Đúng CSS và computed style desktop; mobile giữ viền/shadow, bỏ dịch chuyển để xếp1 cột |
+| Điều khiển có tác dụng, bàn phím | Cả3 nút mở dialog thông tin đúng gói; Enter mở/đóng, Escape đóng. Chỉ là chọn xem minh họa, không đăng ký, thanh toán hoặc gửi liên hệ thật |
+| LMS | index.html + css/style.css; thêm js/script.js ngoài cho tương tác. Không cần ảnh/thư viện |
+
+Đề không quy định chi tiết hành động nghiệp vụ của nút; dialog chỉ trình bày lại nội dung gói và xác nhận đây là minh họa. Không tự tạo dịch vụ hoặc địa chỉ liên hệ. Đã xem desktop/mobile và đối chiếu nội dung với mẫu.
+
+### Ex27 — Card, Modal và Accordion
+
+| Yêu cầu trang199–200 | Kết quả đối chiếu |
+| --- | --- |
+| row.g-4; col-sm-6.col-lg-4; card.h-100.shadow-sm | Đúng lớp Bootstrap thật; desktop3 cột,768px2 cột,390/320px1 cột |
+| Ảnh175px object-fit:cover; card-body.d-flex.flex-column; h5/card-text.text-muted | Đủ3 ảnh đúng thứ tự: Sơn Đoòng,Đồng bằng sông Cửu Long,Phong Nha; đo175px ở mọi viewport |
+| Mô tả3 Card | Đúng từng văn bản trang200, không dùng mô tả khác còn sót trong ảnh mẫu |
+| btn.btn-danger.mt-auto Chi tiết,data-bs-toggle=modal,target#md | Cả3 nút mở đúng Modal chung; title,description và img được lấy từ đúng Card vừa bấm |
+| .modal.fade#md; nút Đóng secondary,dismiss | Thử nút chân Modal,nút X và Escape; đóng xong phục hồi tương tác trang |
+| .accordion#ac mt-4,2 mục,đầu mở/sau đóng,data-bs-parent=#ac | Đúng mặc định. Mở Chi phí tự khép Kinh nghiệm và ngược lại; thử Enter trên nút |
+| Nội dung Accordion | Đúng “Nên đặt vé trước 2 tuần và chuẩn bị trang phục phù hợp theo mùa.” và “Chi phí trung bình từ 2.500.000đ đến 5.500.000đ/người.” |
+| LMS và tài nguyên | index.html,css/style.css,images riêng; bundle Bootstrap và script ngoài local để điều khiển tương tác |
+
+Không tự thêm lịch trình/giá vé từng địa danh khi đề không cung cấp; Modal chỉ trình bày lại dữ liệu Card. Ảnh từ bộ sưu tập đã có, không khẳng định khớp tuyệt đối ảnh mẫu. Ảnh Phong Nha của Tonguc Ozluk/Commons/CC BY-SA4.0 được ghi công ở giao diện và ex27/assets.md. Nội dung du lịch và giá là ví dụ theo đề, không phải dịch vụ thật.
+
+### Ex28 — Carousel và Tabs theo phạm vi Hà chốt
+
+| Yêu cầu trang206–207 | Kết quả đối chiếu |
+| --- | --- |
+| .container max900px,#trinh.carousel.slide rounded overflow-hidden shadow | Đúng lớp/kích thước900px desktop |
+| 3 indicators0/1/2,3 slide,ảnh360px cover | Đủ3 ảnh local Hạ Long/Sơn Đoòng/Bản Giốc, đúng thứ tự,slide1 active; đo height360px |
+| Caption .bg-dark.bg-opacity-50.rounded | Đúng tiêu đề và mô tả: Kỳ quan thiên nhiên thế giới / Khám phá lòng đất kỳ vĩ / Vẻ đẹp biên cương Việt Nam |
+| Nút prev/next và chuyển nhanh | Thử cả hai chiều,quay vòng và đủ3 indicator; ArrowRight khi focus Carousel hoạt động |
+| Tự chạy và điều khiển dừng | Tự đổi slide sau5 giây; nút Tạm dừng/Tiếp tục hoạt động. Sau khi dừng và bấm next, vẫn dừng cho tới khi bấm Tiếp tục; thử bằng đồng hồ giả |
+| ul.nav.nav-pills.mt-4 + .tab-content,3 tab data-bs-toggle=pill | Đúng t1/t2/t3; từng tab chỉ hiện nội dung tương ứng,không reload. ArrowRight chuyển tab và aria-selected đúng |
+| Giới thiệu / Lịch trình | Chép đúng phần đặc tả: dịch vụ tiêu chuẩn4 sao và lịch3 ngày Hà Nội-Hạ Long,Quảng Bình-Sơn Đoòng,Cao Bằng-Bản Giốc |
+| Chi phí bị cắt giữa “vé tham…” | Hà đã chốt chỉ dùng Trọn gói4.900.000đ/người; không tự thêm vé/vận chuyển/khách sạn hoặc khoản bao gồm |
+| LMS/tài nguyên | index.html,css/style.css,images riêng; Bootstrap bundle và script ngoài local |
+
+Ảnh mẫu có ảnh bãi biển gắn tên Hạ Long và nội dung giới thiệu khác đặc tả. Ưu tiên đúng chủ đề ảnh Hạ Long đã có và văn bản phần mô tả. Ghi rõ dữ liệu/giá chỉ là minh họa; không tạo đặt tour. Nút tạm dừng là bổ sung để người dùng kiểm soát Carousel tự chạy, không làm thay cấu trúc bài.
+
+### Ex29 — đúng5 sinh viên và phân trang2/2/1 được Hà duyệt
+
+| Yêu cầu trang213/phạm vi chốt | Kết quả đối chiếu |
+| --- | --- |
+| .card.shadow-sm; h4.fw-bold.mb-0 Bảng kết quả học tập; badge.bg-primary.fs-6 Học kỳ2-2026 | Đúng tiêu đề/lớp/badge theo phần đặc tả, không lấy Tổng42 từ mẫu làm dữ liệu |
+| .table-responsive > table.table.table-striped.table-hover.align-middle; thead.table-dark | Đúng cấu trúc semantic,6 tiêu đề #/Mã SV/Họ và tên/Lớp/Điểm TB/Trạng thái; th có scope |
+| Đúng5 dòng dữ liệu | 2251172001 Nguyễn Văn An64KTPM1 8.6 Đạt;2002 Trần Thị Bình64KTPM1 7.9 Đạt;2003 Lê Hoàng Cường64KTPM2 6.5 Đạt;2004 Phạm Minh Dũng64KTPM2 4.2 Thi lại;2005 Hoàng Thu Hà64CNTT1 9.1 Đạt (mọi mã có tiền tố225117) |
+| Badge Đạt success / Thi lại warning | Đúng text-bg-* và nội dung, không tự tính trạng thái bằng ngưỡng chưa được đề định nghĩa |
+| Trước,1,2,3,Sau trong pagination.justify-content-center | Chuyển thật,2/2/1 dòng; không lặp/chế thêm sinh viên. Trang3 chỉ có Hoàng Thu Hà,STT5,mã2251172005 |
+| Biên/phím và thống kê | Trước disabled ở trang1,Sau disabled ở trang3; active/aria-current đúng; click/Enter chuyển trang; dòng tóm tắt có số5 thật và khoảng hiển thị |
+| Mobile | Chỉ vùng bảng cuộn ngang có chủ đích,không tràn toàn trang; có tabindex/nhãn vùng và đã thử ArrowRight cuộn để xem cột bên phải |
+| LMS | index.html + css/style.css; thêm js/script.js ngoài để phân trang thật,không cần ảnh |
+
+Khác mẫu: phần mô tả chỉ cho5 sinh viên,ảnh mẫu có tên/mã/lớp/điểm khác và Tổng42. Hà đã chọn5 dòng của phần đặc tả và3 trang2/2/1, nên số dòng trang đầu khác hình5 dòng; đây là điều chỉnh được duyệt, không nhận là bộ dữ liệu15/42 sinh viên. Không có bộ lọc cụ thể trong đặc tả nên không tự dựng ô lọc hoặc thêm dữ liệu.
+
+### Ex12 — In lịch theo ngày/tháng/năm với nền GIF tự tạo
+
+| Yêu cầu trang92–93 | Kết quả đối chiếu |
+| --- | --- |
+| Nền lặp GIF; khung420px rgba(255,255,255,.94),radius10,shadow | GIF89a thật32×32 tự tạo theo Hà duyệt; background-repeat:repeat; đo420px desktop,co trên mobile |
+| Tờ lịch border1px#ccc,trắng,4 div năm/tháng/ngày/thứ | Đúng cấu trúc; năm14px đỏ#C62828,tháng/thứ18px xanh#1565C0,ngày52px đậm đỏ |
+| Form3 input number và In lịch,viền2px#1565C0,radius8,flex gap10 | Đúng label/for/id,submit cập nhật tại chỗ bằng preventDefault; Enter ở input cũng hoạt động |
+| new Date(year,monthIndex,day) và Intl.DateTimeFormat vi-VN weekday long | Dùng đúng kỹ thuật; so lại thành phần ngày/tháng/năm sau tạo Date để chặn ngày tự rollover |
+| Ngày/tháng/năm hợp lệ | Chặn rỗng,thập phân,0/âm,tháng13,năm ngoài1–9999,31/4,31/6,30/2; lỗi giữ nguyên tờ lịch hợp lệ trước đó |
+| Năm nhuận | 29/2/2024 và2000 hợp lệ;1900/2100 không hợp lệ; năm4 hợp lệ,không bị Date tự đổi thành1904; năm1 hiển thị năm1 |
+| Thứ đúng lịch | 24/12/2026→Thứ Năm,29/2/2024→Thứ Năm,29/2/2000→Thứ Ba,31/1/2026→Thứ Bảy,30/4/2026→Thứ Năm |
+| Chào theo giờ thực,không theo ngày lịch đang tra | Đúng trước12 sáng,12–17 chiều,từ18 tối; đã thử ranh giới11:59/12:00/18:00 bằng đồng hồ giả;17px đỏ nghiêng margin16px0 |
+| LMS | index.html,css/style.css,js/script.js; bổ sung images/background.gif dùng CSS tương đối |
+
+Ảnh mẫu ghi Thứ hai khi hiển thị24/12/2026,khác ví dụ Thứ Năm trong phần mô tả và tính toán Date/Intl. Sản phẩm dùng kết quả thực Thứ Năm. Nút **In lịch** theo đặc tả là kết xuất tờ lịch lên trang,không có yêu cầu mở hộp thoại máy in; không tự gọi window.print(). Khoảng năm1–9999 là ràng buộc triển khai được nêu trong thông báo,không nhận là số liệu giảng viên đã cho. Nền GIF nhẹ là tài nguyên tự tạo được Hà duyệt,không nhận là Nen.gif gốc; xem ex12/assets.md.
+
+### Ex15 — Calculator an toàn và đúng lưới
+
+| Yêu cầu trang111 | Kết quả đối chiếu |
+| --- | --- |
+| Vỏ320px nền#111827 radius16,shadow0 20px50px rgba(0,0,0,.5) | Đúng CSS/kích thước desktop,co dưới320px để không tràn |
+| Màn hình#022c22,chữ#4ade80 monospace,căn phải,biểu thức + kết quả34px | Đúng hai dòng,phép nhân/chia/trừ hiển thị ký hiệu theo nút,kết quả cập nhật |
+| Lưới4×5,nút0 span2 |19 nút chiếm20 ô; nút ngoặc kết hợp ( ) chọn mở/đóng theo ngữ cảnh,không bỏ ngoặc hoặc thêm hàng thứ6 |
+| Số0–9/dấu chấm #25313f,phép toán #0d6efd,C#dc2626,=#16a34a | Đúng màu/nhóm nút; đủ +,−,×,÷,%,ngoặc |
+| Tính biểu thức an toàn | Bộ phân tích recursive-descent cho số/ngoặc/unary và ưu tiên nhân-chia-dư trước cộng-trừ; không eval/Function hoặc thực thi chuỗi người dùng |
+| Chuột/bàn phím | Thử cả nhập bàn phím và tính hoàn toàn bằng nút,Enter/= để tính,Escape/Delete/C đặt lại,Backspace xóa ký tự; nút native hoạt động Enter/Space |
+| Phép tính |12+8×3=36;(12+8)×3=60;0.1+0.2=0.3;.5+.25=.75;−5+2=−3;2×−3=−6;7÷2=3.5;10%3=1;biểu thức lồng nhau tính đúng |
+| Dữ liệu lỗi/phục hồi |1÷0,0÷0,7%0 báo lỗi;biểu thức dang dở/thiếu ngoặc báo lỗi,không Infinity/NaN;gõ số sau lỗi bắt đầu lại;không chèn hai chấm thập phân trong cùng số |
+| Tiếp tục/đặt lại | Phép toán sau dấu= nối kết quả trước,nhập số sau= bắt đầu phép mới;C xóa biểu thức/kết quả và cờ lỗi |
+| LMS | index.html + css/style.css + js/script.js,không ảnh/thư viện ngoài |
+
+Đề không định nghĩa nghĩa của %,nên triển khai **phép chia lấy dư nhị phân**,đã ghi aria-label và README; không tự nhận đây là yêu cầu phần trăm của giảng viên. Kết quả làm tròn12 chữ số có nghĩa để hạn chế sai số số thực trong bài cơ bản;giới hạn biểu thức200 ký tự và chặn kết quả không hữu hạn. Các ràng buộc này là lựa chọn triển khai,không phải thông số đề. Nút ngoặc kết hợp là cách đáp ứng đồng thời đủ phép toán,4×5 và nút0 chiếm2 ô.
+
+### Bằng chứng chung và đồng bộ
+
+- Chrome qua Playwright tại1366×900,768×900,390×900,320×900: **24 ca bố cục** cho6 bài,không tràn ngang toàn trang,lỗi JavaScript hoặc request thất bại; mọi ảnh có src tải local thành công. ex29 có cuộn ngang trong vùng bảng theo chủ đích responsive.
+- Đã xem ảnh chụp desktop/mobile của cả6 sản phẩm; kiểm tra trực tiếp chức năng như từng mục trên,bàn phím,ảnh và đường dẫn. Bộ kiểm tra/kết quả JSON tại C:/Windows/Temp/cse122-tools/batch3-tests.json và final-batch3.cjs;không commit công cụ/file tạm.
+- Kiểm tra syntax JS,tất cả đường dẫn tương đối/mục lục,hash6 PDF,hash ảnh sao chép và Bootstrap trước commit. Thư viện5.3.3 thật giữ nguyên byte kèm MIT;CSS tùy chỉnh trong css/style.css,JS tương tác ngoài. Các tệp bổ sung js/thư viện/nguồn ảnh phục vụ chạy độc lập,không thay đường dẫn LMS bắt buộc.
+- Cập nhật README,index và kiểm kê nguồn; chỉ commit/push **ex24/ex27/ex28/ex29/ex12/ex15** cùng tài liệu quản lý. Đề PDF,CV và BoSung nguồn vẫn ngoài Git. Không sửa ex20 hoặc bài khác;không có thay đổi phụ thuộc dùng chung cần làm lại ex20.
+- Giới hạn: Chrome tại các viewport trên,chưa kiểm thử đa trình duyệt/được LMS chấm. Phần Chi phí ex28 và phân trang ex29 theo quyết định Hà duyệt;nền ex12 và ảnh tận dụng không khẳng định trùng mẫu. Không tự nộp LMS hoặc tạo dịch vụ/đăng ký/thanh toán thật.

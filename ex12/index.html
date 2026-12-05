@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>In lịch tờ theo Ngày – Tháng – Năm</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <main class="calendar-app">
+      <div class="calendar-sheet" id="calendar-result" role="status">
+        <div class="year"></div>
+        <div class="month"></div>
+        <div class="day"></div>
+        <div class="weekday"></div>
+      </div>
+      <p class="greeting" id="greeting"></p>
+      <form id="calendar-form" novalidate>
+        <label for="day"
+          >Ngày<input
+            id="day"
+            type="number"
+            min="1"
+            max="31"
+            step="1"
+            required /></label
+        ><label for="month"
+          >Tháng<input
+            id="month"
+            type="number"
+            min="1"
+            max="12"
+            step="1"
+            required /></label
+        ><label for="year"
+          >Năm<input
+            id="year"
+            type="number"
+            min="1"
+            max="9999"
+            step="1"
+            required /></label
+        ><button type="submit">In lịch</button>
+      </form>
+      <p id="date-error" role="alert" hidden></p>
+    </main>
+    <script src="js/script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,34 @@
+@import url("bootstrap.min.css");
+body {
+  background: #f6f8fc;
+}
+.container {
+  max-width: 900px;
+}
+.carousel-item img {
+  height: 360px;
+  object-fit: cover;
+}
+.carousel-caption {
+  padding: 14px 10px;
+  bottom: 2rem;
+}
+.carousel-caption h5 {
+  margin-bottom: 4px;
+}
+.carousel:focus-visible {
+  outline: 3px solid #0d6efd;
+  outline-offset: 4px;
+}
+@media (max-width: 420px) {
+  .carousel-caption {
+    left: 10%;
+    right: 10%;
+  }
+  .carousel-caption h5 {
+    font-size: 18px;
+  }
+  .carousel-caption p {
+    font-size: 14px;
+  }
+}

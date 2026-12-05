@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Máy tính bỏ túi đơn giản</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <main class="calculator" aria-label="Máy tính bỏ túi">
+      <div class="display">
+        <div id="expression" class="expression" aria-label="Biểu thức"></div>
+        <div id="result" class="result" role="status" aria-live="polite">0</div>
+      </div>
+      <div class="keypad">
+        <button
+          type="button"
+          data-key="C"
+          class="key clear"
+          aria-label="Xóa tất cả"
+        >
+          C</button
+        ><button
+          type="button"
+          data-key="( )"
+          class="key parentheses"
+          aria-label="Mở hoặc đóng ngoặc"
+        >
+          ( )</button
+        ><button
+          type="button"
+          data-key="%"
+          class="key operator"
+          aria-label="Chia lấy dư"
+        >
+          %</button
+        ><button type="button" data-key="÷" class="key operator">÷</button
+        ><button type="button" data-key="7" class="key number">7</button
+        ><button type="button" data-key="8" class="key number">8</button
+        ><button type="button" data-key="9" class="key number">9</button
+        ><button type="button" data-key="×" class="key operator">×</button
+        ><button type="button" data-key="4" class="key number">4</button
+        ><button type="button" data-key="5" class="key number">5</button
+        ><button type="button" data-key="6" class="key number">6</button
+        ><button type="button" data-key="−" class="key operator">−</button
+        ><button type="button" data-key="1" class="key number">1</button
+        ><button type="button" data-key="2" class="key number">2</button
+        ><button type="button" data-key="3" class="key number">3</button
+        ><button type="button" data-key="+" class="key operator">+</button
+        ><button type="button" data-key="0" class="key zero">0</button
+        ><button type="button" data-key="." class="key number">.</button
+        ><button type="button" data-key="=" class="key equals">=</button>
+      </div>
+    </main>
+    <script src="js/script.js"></script>
+  </body>
+</html>

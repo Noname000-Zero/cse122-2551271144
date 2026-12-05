@@ -1,0 +1,26 @@
+@import url("bootstrap.min.css");
+body {
+  background: #f6f8fc;
+}
+.container {
+  max-width: 1100px;
+}
+table {
+  min-width: 640px;
+}
+thead th {
+  white-space: nowrap;
+}
+header {
+  flex-wrap: wrap;
+}
+header .badge {
+  white-space: normal;
+}
+th,
+td {
+  padding: 12px !important;
+}
+.table-responsive {
+  overscroll-behavior-x: contain;
+}

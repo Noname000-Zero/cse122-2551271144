@@ -25,6 +25,12 @@ Mở index.html ở thư mục gốc bằng trình duyệt để chọn bài; ho
 | ex16 | [Danh sách việc cần làm](ex16/index.html) | Đã kiểm tra thêm, đánh dấu, xóa, bộ đếm và dữ liệu rỗng; không lưu sau tải lại |
 | ex19 | [Mũi Né – Huyền bí và quyến rũ](ex19/index.html) | Đã có ảnh Hà bổ sung; kiểm tra theo đề/mẫu hiện có và desktop/mobile |
 | ex20 | [Phòng thí nghiệm hiệu ứng ảnh](ex20/index.html) | Đã kiểm tra đủ 13 hiệu ứng, gồm SVG Wave thật; dùng ảnh hoa hồng local sẵn có |
+| ex24 | [Bảng giá khoá học](ex24/index.html) | Đã kiểm tra ba gói, nút chọn gói minh họa và desktop/mobile |
+| ex27 | [Danh lam thắng cảnh: Card, Modal, Accordion](ex27/index.html) | Đã kiểm tra ba Card/ảnh, Modal đúng nội dung và Accordion |
+| ex28 | [Trình chiếu ảnh Carousel & Tabs](ex28/index.html) | Đã kiểm tra tự chạy, tạm dừng, điều hướng và Tabs; Chi phí theo phần Hà chốt |
+| ex29 | [Bảng kết quả học tập và phân trang](ex29/index.html) | Đã kiểm tra đúng 5 sinh viên, phân trang 2/2/1 theo Hà duyệt |
+| ex12 | [In lịch tờ theo Ngày – Tháng – Năm](ex12/index.html) | Đã kiểm tra ngày/năm nhuận và lời chào; nền GIF tự tạo theo Hà duyệt |
+| ex15 | [Máy tính bỏ túi](ex15/index.html) | Đã kiểm tra phép tính, ngoặc, thập phân, chia cho 0 và bàn phím |
 | BTTH01 | [Hướng dẫn](BTTH01/README.md) | Giữ nguyên |
 
 ex04–ex06 dùng ảnh mới Hà cung cấp, khác ảnh gốc trong PDF; không xác nhận khớp từng điểm ảnh của mẫu. [Báo cáo đối chiếu chi tiết](VERIFICATION.md). Các thư mục bai01–bai03 giữ nguyên. Trạng thái push kiểm tra bằng lịch sử commit trên GitHub, không đồng nghĩa nộp LMS hoặc được chấm đạt.
@@ -46,3 +52,11 @@ Mở index.html ở gốc hoặc trực tiếp exNN/index.html bằng Chrome. ex
 Mở index.html gốc để chọn bài hoặc mở trực tiếp exNN/index.html. ex30 dùng Bootstrap local kèm giấy phép MIT, không cần cài đặt. Số liệu Admin là dữ liệu minh họa từ đề; thao tác thêm bài chỉ trong phiên demo. To-do dùng dữ liệu mẫu theo ảnh đề và không lưu sau tải lại vì đề không yêu cầu. Không thao tác nộp LMS.
 
 ex18/ex19 hiện không còn thiếu tài nguyên bắt buộc. Đã chuẩn hóa bản sao ảnh thành sesbania-flowers.jpg và mui-ne-sand-dunes.jpg, giữ nguyên hai tệp ban đầu trên máy. Ảnh do Hà cung cấp, không khẳng định trùng tuyệt đối ảnh mẫu PDF bị lỗi; hồ sơ tại ex18/assets.md và ex19/assets.md.
+
+## Đợt ex24, ex27, ex28, ex29, ex12, ex15
+
+Đã đọc đủ16 trang của sáu PDF và triển khai theo thứ tự Hà giao. Sáu bài đã hoàn thiện trong phạm vi đề và các quyết định đã xác nhận, đã kiểm tra và thuộc đợt commit/push này; đối chiếu lịch sử GitHub để xác minh đồng bộ. Không còn tài nguyên bắt buộc đang thiếu.
+
+ex29 dùng đúng5 sinh viên và chia3 trang2/2/1, không thêm hồ sơ. ex28 chỉ dùng phần Chi phí đầy đủ đọc được theo Hà duyệt. ex12 dùng GIF nền tự tạo, nút In lịch cập nhật tờ lịch trên trang; không mở hộp thoại máy in. ex15 dùng nút ngoặc kết hợp để giữ lưới4×5; dấu % là phép chia lấy dư, đây là lựa chọn triển khai vì đề không định nghĩa nghĩa của ký hiệu. Các lựa chọn/giới hạn và nguồn ảnh được ghi trong VERIFICATION.md.
+
+Mở index.html gốc hoặc exNN/index.html bằng Chrome; thư viện và ảnh dùng local, không cần npm/máy chủ. ex20 và các sản phẩm cũ giữ nguyên; không nộp LMS.

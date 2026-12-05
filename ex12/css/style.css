@@ -1,0 +1,109 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  padding: 40px 16px;
+  background: #f7fafc url("../images/background.gif") repeat;
+  color: #222;
+  font:
+    16px/1.4 Arial,
+    sans-serif;
+}
+.calendar-app {
+  max-width: 420px;
+  width: 100%;
+  margin: auto;
+  background: rgba(255, 255, 255, 0.94);
+  border-radius: 10px;
+  box-shadow: 0 12px 28px #0f172a20;
+  padding: 24px;
+}
+.calendar-sheet {
+  text-align: center;
+  border: 1px solid #ccc;
+  background: #fff;
+  padding: 18px;
+}
+.year {
+  font-size: 14px;
+  color: #c62828;
+}
+.month,
+.weekday {
+  font-size: 18px;
+  color: #1565c0;
+}
+.day {
+  font-size: 52px;
+  font-weight: bold;
+  color: #c62828;
+}
+.greeting {
+  font-style: italic;
+  color: #c62828;
+  font-size: 17px;
+  margin: 16px 0;
+  text-align: center;
+}
+form {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #1565c0;
+  border-radius: 8px;
+  padding: 14px 10px;
+}
+label {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 14px;
+  min-width: 0;
+  flex: 1;
+}
+input {
+  width: 100%;
+  min-width: 0;
+  padding: 6px 3px;
+  border: 1px solid #aeb8c5;
+  border-radius: 4px;
+  font: inherit;
+  text-align: center;
+}
+button {
+  background: #546e7a;
+  color: #fff;
+  border: 0;
+  border-radius: 5px;
+  padding: 10px 12px;
+  font: inherit;
+  cursor: pointer;
+  align-self: stretch;
+}
+input:focus-visible,
+button:focus-visible {
+  outline: 3px solid #90caf9;
+  outline-offset: 2px;
+}
+#date-error {
+  color: #b91c1c;
+  margin-bottom: 0;
+  font-size: 14px;
+}
+[aria-invalid="true"] {
+  border-color: #b91c1c;
+}
+@media (max-width: 360px) {
+  .calendar-app {
+    padding: 18px 12px;
+  }
+  form {
+    gap: 6px;
+    padding: 12px 6px;
+  }
+  button {
+    padding: 8px;
+  }
+}

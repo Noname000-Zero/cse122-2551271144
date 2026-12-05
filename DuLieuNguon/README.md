@@ -58,3 +58,16 @@ Cập nhật ex13: Hà đã đồng ý tự tạo bộ LED GIF. Sản phẩm có
 ## Hoàn thiện ex18/ex19 sau khi nhận ảnh trực tiếp trong sản phẩm
 
 Hà đã đặt dien-dien-3286.jpg tại ex18/images và 0sm6ao7xebt1693753714201.jpg tại ex19/images. Đã kiểm kê mới toàn bộ hai thư mục và mở cả hai ảnh thật; không chỉ tìm trong DuLieuNguon. Hai bản sao chuẩn hóa dùng trong sản phẩm: ex18/images/sesbania-flowers.jpg và ex19/images/mui-ne-sand-dunes.jpg, cùng SHA-256 với ảnh ban đầu. Ảnh ban đầu giữ nguyên tại chỗ, ignore riêng để không commit trùng; không xóa hoặc ghi đè. Bỏ ignore cấp thư mục ex18/ex19, hai bài không còn là nháp thiếu ảnh. README nhận tài nguyên của cả hai bài đã cập nhật đủ tài nguyên; đề gốc vẫn ngoài Git.
+
+## Kiểm kê ex24, ex27, ex28, ex29, ex12, ex15 — 05/12/2026
+
+Có đủ sáu PDF: ex24 2 trang, ex27 3, ex28 3, ex29 3, ex12 3, ex15 2; tổng16 trang, gồm quy chuẩn cuối. Đã đọc toàn bộ văn bản, render mọi trang và mở xem các mẫu; không có sản phẩm sáu bài trước đợt triển khai. Đề gốc giữ nguyên ngoài Git.
+
+- ex24: không cần ảnh. Phần mô tả dừng ở gói Pro, nhưng gói Team và nội dung đầy đủ đọc được trong mẫu; không tự đoán gói thứ ba.
+- ex27: dùng3 bản sao ảnh Sơn Đoòng/miền Tây/Phong Nha từ bộ sưu tập, images riêng và ghi công ảnh Commons trong giao diện/assets.md. Không cần thêm ảnh.
+- ex28: dùng3 ảnh Hạ Long/Sơn Đoòng/Bản Giốc có sẵn. Hà đã chốt nội dung Chi phí: chỉ phần đọc được “Trọn gói4.900.000đ/người”; không thêm khoản bao gồm. BoSung/README.md đã ghi quyết định, không còn chờ tài liệu bắt buộc.
+- ex29: chỉ có5 sinh viên, Hà đã duyệt chia3 trang2/2/1. Không tạo thêm hồ sơ hoặc giả tổng42. BoSung/README.md đã cập nhật không thiếu dữ liệu.
+- ex12: Nen.gif gốc không có; Hà đã duyệt tự tạo GIF nền lặp nhẹ. Sản phẩm có background.gif thật32×32. BoSung/README.md đã cập nhật đủ tài nguyên; không khẳng định khớp ảnh nền gốc.
+- ex15: không cần ảnh. Bốn cột×năm hàng được giữ bằng nút ngoặc kết hợp; không bỏ phép toán của đề.
+
+Không sửa mã/ảnh nguồn của ex20 hoặc bài khác. Các ảnh được sao chép độc lập; không hotlink hoặc liên kết sang DuLieuNguon.
