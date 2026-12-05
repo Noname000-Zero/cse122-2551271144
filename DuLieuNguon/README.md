@@ -35,3 +35,7 @@ Chung/: quy định dùng chung. exNN/: đề, mẫu, phản hồi; BoSung/ bên
 - ex22: không dùng ảnh. BoSung/README.md xác nhận không thiếu tài nguyên.
 
 PDF ex21 chỉ có mô tả đầu và PDF ex22 dừng giữa câu trước trang quy chuẩn. Hà đã xác nhận chốt cả hai theo phần đề và ảnh mẫu hiện có; không yêu cầu cung cấp tiếp để chặn công việc. Bốn ảnh ex21 vẫn cần bổ sung. Không tự khẳng định đã đọc phần đề không có trong tệp.
+
+## Cập nhật ex21 sau khi Hà duyệt tài nguyên tự tạo
+
+Không còn yêu cầu bổ sung bốn ảnh không xác định được từ đề. Sản phẩm có bốn SVG tự tạo trong ex21/images, gồm biểu tượng lập trình trung tính, họa tiết banner và hai banner học HTML/CSS, JavaScript. Không nhận là logo đơn vị thật hoặc ảnh gốc mẫu. PDF và các tài liệu nguồn vẫn giữ nguyên ngoài Git.

@@ -310,3 +310,34 @@ Không thêm yêu cầu lưu chế độ hoặc suy đoán phần mô tả thi�
 - Đã thử các tương tác mô tả trên, không chỉ chụp trang. Không dùng thư viện giả Bootstrap. ex25/ex26 dùng Bootstrap5.3.3 phân phối chính thức và giữ LICENSE MIT; nguồn/phiên bản ghi trong dependencies.md. Mục tiêu chương nêu CDN, nhưng theo yêu cầu Hà dùng đường dẫn tương đối và có đủ mã local, thư viện được lưu cùng bài; style.css import CSS cùng thư mục, JS dùng tệp local. Đây là lựa chọn triển khai có chủ đích.
 - Kiểm tra JavaScript syntax, tài nguyên/neo tương đối, hash sáu PDF nguồn và bản sao ảnh trước commit; không đưa node_modules, công cụ tạm, PDF đề, CV hoặc BoSung nguồn vào Git. Công cụ kiểm tra/screenshot đặt tại C:/Windows/Temp/cse122-tools, không trộn vào sản phẩm.
 - Năm bài hoàn thiện trong đợt này: **ex17,ex25,ex26,ex14,ex22**. Chỉ commit/push năm sản phẩm này và tài liệu quản lý; ex21 giữ local. Không sửa sản phẩm cũ, không thao tác LMS, không báo đã được chấm đạt. Kết quả kiểm tra giới hạn ở Chrome và các viewport nêu trên, chưa kiểm thử đa trình duyệt.
+
+
+## Hoàn thiện ex21 bằng tài nguyên tự tạo theo Hà chấp thuận
+
+Kết luận hiện hành: **ex21 hoàn thiện và qua kiểm tra trong phạm vi đề + ảnh mẫu được Hà chốt**. Kết luận này thay trạng thái nháp/thiếu 4 ảnh trong phần kiểm tra sáu bài trước. Không còn yêu cầu Hà tìm ảnh theo các tên nguồn không xác định được.
+
+### Căn cứ và tài nguyên thay thế
+
+Đã mở lại cả hai trang PDF ex21: trang nội dung sách157 và trang quy chuẩn. Đề không xác định được ảnh gốc: mẫu hiện ảnh lỗi với chữ thay thế Logo, Quảng cáo1, Quảng cáo2; tệp nền chỉ nêu tên Nen_banner.jpg, không mô tả chủ đề. Chữ Trung Tâm Tin học – ĐH KHTN nằm trong bài HTML, không đủ để nhận logo của đơn vị đó. Kiểm kê lại repository không có ZIP/bộ ảnh gốc; ZIP PhysicsSim lân cận không có tài nguyên ảnh phù hợp. Giữ nguyên PDF và tài nguyên nguồn.
+
+Hà đã cho phép dùng bốn tài nguyên tự tạo. Không khẳng định khớp tuyệt đối ảnh mẫu, không nhận là ảnh gốc hoặc logo của trường/đơn vị thật.
+
+| Tệp thật trong ex21/images | Nội dung và cách dùng | Kết quả |
+| --- | --- | --- |
+| code-logo.svg | Dấu ngoặc mã và dấu gạch chéo trung tính, SVG64×64, img cạnh tiêu đề | Đã mở/hiển thị đúng |
+| banner-background.svg | Họa tiết mã trắng mờ7%, nền SVG trong suốt; background-image từ ../images/ trên nền CSS #C62828 | Đã tải/render đúng, tiêu đề trắng dễ đọc |
+| html-css-banner.svg | Banner minh họa Thực hành HTML & CSS, SVG320×320, cột phải | Đã mở/hiển thị đúng |
+| javascript-banner.svg | Banner minh họa Luyện tập JavaScript, SVG320×320, dưới banner HTML/CSS | Đã mở/hiển thị đúng |
+
+SVG được Codex tạo trực tiếp bằng mã vector theo yêu cầu Hà, không dùng ảnh/logo bên thứ ba. Tệp XML/SVG thật, đúng đuôi .svg, không script, font hoặc tài nguyên tải ngoài. Không thêm thương hiệu, ưu đãi, liên kết dịch vụ hoặc quảng cáo giả; hai banner chỉ là hình minh họa học tập, không có liên kết. Hồ sơ chi tiết: ex21/assets.md.
+
+### Đối chiếu và kiểm tra thực tế
+
+- Giữ CSS Grid Areas desktop: "banner banner banner" / "menu main qc", menu200px; banner kéo dài toàn hàng, đỏ #C62828 và chữ trắng; menu gradient #C62828 → #8E0000. Không frameset/frame.
+- Giữ nguyên nội dung bài, tiêu đề, menu và phần mẫu đã triển khai. Ba chuyên mục không có nội dung trong đề tiếp tục thông báo ngắn đúng phạm vi chốt, không tự viết bài học hoặc coi đó là dữ liệu được cung cấp.
+- Chrome/Playwright tại1366×900,768×900,390×900,320×900: logo và hai banner img tải thành công, background SVG decode thành công; không tràn ngang hoặc lỗi trang/tài nguyên. Ở mobile chuyển grid một cột; hai banner cạnh nhau không méo tỷ lệ.
+- Thử click đủ4 neo #html, #javascript, #objects, #css ở mỗi viewport: fragment đúng, đích tồn tại/hiện được. Mở ex21 từ mục lục gốc hoạt động. Đã xem screenshot desktop1366 và mobile390/320, cùng bản xem bốn SVG; không còn vùng chờ ảnh.
+- Toàn bộ tài nguyên được gọi bằng đường dẫn tương đối; Chrome chỉ yêu cầu file local, không hotlink. index.html dùng css/style.css, ảnh trong images riêng. Không inline CSS/JS trong HTML; SVG dùng thuộc tính đồ họa của chính tệp vector.
+- Bỏ ignore riêng /ex21/, cập nhật mục lục và README nhận tài nguyên để không tiếp tục báo thiếu ảnh. Chỉ commit sản phẩm ex21 và hồ sơ quản lý liên quan; không sửa mã bài khác, không đưa PDF/CV/BoSung gốc lên Git.
+
+Giới hạn: tài nguyên là bản thay thế được Hà duyệt, không phải phục dựng ảnh gốc. Đề chỉ có phần mô tả/ảnh mẫu hiện có; chưa kiểm thử đa trình duyệt hoặc được LMS chấm. Không thao tác nộp LMS. Bộ kiểm tra/screenshot nằm trong C:/Windows/Temp/cse122-tools, không commit công cụ tạm.

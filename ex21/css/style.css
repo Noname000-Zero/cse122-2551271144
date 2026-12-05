@@ -1,0 +1,133 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  padding: 28px 16px;
+  background: #f3f4f6;
+  color: #222;
+  font:
+    15px/1.5 Arial,
+    sans-serif;
+}
+.portal {
+  max-width: 1100px;
+  margin: auto;
+  display: grid;
+  grid-template-areas: "banner banner banner" "menu main qc";
+  grid-template-columns: 200px minmax(0, 1fr) 160px;
+  min-height: 560px;
+  background: #fff;
+}
+.banner {
+  grid-area: banner;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 18px;
+  background-color: #c62828;
+  background-image: url("../images/banner-background.svg");
+  background-position: right center;
+  background-size: auto 120px;
+  background-repeat: no-repeat;
+  color: #fff;
+}
+h1 {
+  font-size: 23px;
+  margin: 0;
+}
+.logo {
+  width: 64px;
+  min-width: 64px;
+  height: 64px;
+  display: block;
+}
+.menu {
+  grid-area: menu;
+  background: linear-gradient(#c62828, #8e0000);
+}
+.menu a {
+  display: block;
+  color: #fff;
+  padding: 12px 14px;
+  border-bottom: 1px solid #ffffff30;
+  text-decoration: none;
+}
+.menu a:hover,
+.menu a:focus-visible {
+  background: #ffffff20;
+}
+main {
+  grid-area: main;
+  min-width: 0;
+  padding: 20px;
+}
+h2 {
+  color: #c62828;
+  font-size: 21px;
+  margin: 0 0 12px;
+}
+.exercise-links {
+  background: #ffe08a;
+  border-radius: 5px;
+  padding: 10px 14px;
+}
+.example {
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  margin-top: 16px;
+  padding: 16px;
+}
+.example-text {
+  text-align: center;
+}
+.advertisements {
+  grid-area: qc;
+  padding: 16px 8px;
+}
+.advertisements img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.advertisements img + img {
+  margin-top: 12px;
+}
+.pending-data {
+  margin-top: 28px;
+  padding-top: 20px;
+  border-top: 1px dashed #cbd5e1;
+  scroll-margin-top: 16px;
+}
+.pending-data h2 {
+  font-size: 17px;
+}
+.pending-data p {
+  color: #64748b;
+  font-size: 14px;
+}
+@media (max-width: 760px) {
+  .portal {
+    grid-template-areas: "banner" "menu" "main" "qc";
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .advertisements {
+    display: flex;
+    gap: 12px;
+  }
+  .advertisements > img {
+    flex: 1;
+    min-width: 0;
+    width: calc((100% - 12px) / 2);
+    align-self: flex-start;
+  }
+  .advertisements > img + img {
+    margin-top: 0;
+  }
+  .banner {
+    padding: 16px;
+  }
+  h1 {
+    font-size: 19px;
+  }
+}

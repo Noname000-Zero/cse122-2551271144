@@ -15,7 +15,7 @@ Mở index.html ở thư mục gốc bằng trình duyệt để chọn bài; ho
 | ex11 | [Thư viện ảnh Việt Nam](ex11/index.html) | Đã kiểm tra đủ 6 ảnh đúng thứ tự; thuộc đợt đồng bộ hiện tại |
 | ex17 | [Kiểm tra dữ liệu biểu mẫu bằng JavaScript](ex17/index.html) | Đã kiểm tra desktop/mobile và tương tác; bản mô phỏng, không tạo tài khoản thật |
 | ex25 | [Trang du lịch với Navbar & Grid](ex25/index.html) | Đã kiểm tra desktop/mobile, 3 ảnh local, menu và hộp chi tiết |
-| ex21 | Cổng thông tin 4 vùng — bản nháp local tại ex21/index.html | Chưa hoàn thành: thiếu logo, nền banner và 2 ảnh quảng cáo; không đưa bản nháp lên GitHub |
+| ex21 | [Cổng thông tin 4 vùng](ex21/index.html) | Đã kiểm tra desktop/mobile và neo; dùng 4 SVG tự tạo theo Hà chấp thuận, không khẳng định trùng mẫu |
 | ex26 | [Đăng ký CLB Lập trình Web](ex26/index.html) | Đã kiểm tra desktop/mobile, kiểm tra nhập liệu và reset; chưa gửi đăng ký thật |
 | ex14 | [6 kỳ quan thiên nhiên Việt Nam](ex14/index.html) | Đã kiểm tra 6 ảnh/nội dung/thứ tự và lưới desktop/mobile |
 | ex22 | [Chuyển đổi giao diện Sáng / Tối](ex22/index.html) | Đã kiểm tra chuyển màu và bàn phím; phạm vi đề + ảnh mẫu được Hà chốt |
@@ -29,6 +29,6 @@ ex07 dùng ảnh Double Rich mới Hà cung cấp; ex08 dùng ảnh thay thế �
 
 ## Đợt sáu bài ngày 05/12/2026
 
-Đã đọc đủ 18 trang PDF theo thứ tự ex17, ex25, ex21, ex26, ex14, ex22. Năm bài có liên kết ở trên đã kiểm tra và nằm trong đợt commit/push này; xác minh trạng thái đồng bộ bằng lịch sử GitHub. ex21 chỉ giữ local và chờ 4 ảnh tại DuLieuNguon/ex21/BoSung. Hà đã chốt ex21/ex22 theo phần đề và ảnh mẫu hiện có. Không ghi đã nộp hoặc được chấm đạt.
+Đã đọc đủ 18 trang PDF theo thứ tự ex17, ex25, ex21, ex26, ex14, ex22. Năm bài ex17, ex25, ex26, ex14, ex22 đã được kiểm tra và đồng bộ ở đợt đầu; ex21 hoàn thiện ở đợt bổ sung tài nguyên tự tạo. Xác minh trạng thái đồng bộ bằng lịch sử GitHub. ex21 sau đó đã hoàn thiện với 4 SVG tự tạo theo Hà chấp thuận; không còn chờ ảnh gốc không xác định được từ đề. Hà đã chốt ex21/ex22 theo phần đề và ảnh mẫu hiện có. Không ghi đã nộp hoặc được chấm đạt.
 
 Mở index.html ở gốc hoặc trực tiếp exNN/index.html bằng Chrome. ex25/ex26 dùng Bootstrap 5.3.3 thật được lưu kèm theo giấy phép MIT, nạp bằng đường dẫn tương đối để hoạt động khi không có mạng; không cần npm hoặc máy chủ. Ảnh ex14/ex25 tận dụng bản đã có, không khẳng định giống tuyệt đối ảnh mẫu. Xem VERIFICATION.md để đối chiếu từng yêu cầu.
